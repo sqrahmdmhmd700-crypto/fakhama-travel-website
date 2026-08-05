@@ -1,0 +1,1097 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>فخامة سفر | خدمات سفر فاخرة</title>
+<link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@500;600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/header.css">
+<link rel="stylesheet" href="css/hero.css">
+<link rel="stylesheet" href="css/services.css">
+<link rel="stylesheet" href="css/service-modal.css">
+<link rel="stylesheet" href="css/sections.css">
+<link rel="stylesheet" href="css/effects.css">
+</head>
+<body>
+
+<!-- PHASE 16 — loading experience -->
+<div class="splash" id="splash" aria-hidden="true">
+  <svg class="splash-logo" viewBox="0 0 117.366 79.018"><use href="#logo-mark"/></svg>
+</div>
+
+<!-- PHASE 16 — ambient background (dark mode) -->
+<div class="bg-fx" id="bgFx" aria-hidden="true">
+  <div class="bg-fx__aurora"></div>
+  <div class="bg-fx__mesh"></div>
+  <div class="bg-fx__stars"></div>
+</div>
+<div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+<!-- ICON SPRITE (unified outline system) -->
+<svg width="0" height="0" style="position:absolute">
+<defs>
+<symbol id="i-plane" viewBox="0 0 24 24"><path d="M3 13l7-2 4-7 2 1-2 7 6 3-1 2-6.5-1.5L9 20l-2-1 1-4.5L3 13z"/></symbol>
+<symbol id="i-bus" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="12" rx="3"/><path d="M3 12h18M7 20v-3M17 20v-3"/><circle cx="7.5" cy="9" r="0" /></symbol>
+<symbol id="i-car" viewBox="0 0 24 24"><path d="M4 16V12l2.2-5A2 2 0 0 1 8 6h8a2 2 0 0 1 1.8 1l2.2 5v4"/><path d="M4 16h16v3a1 1 0 0 1-1 1h-1a1 1 0 0 1-1-1v-1H7v1a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1v-3z"/><circle cx="7.5" cy="16" r="1.4"/><circle cx="16.5" cy="16" r="1.4"/></symbol>
+<symbol id="i-passport" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2.5"/><circle cx="12" cy="10" r="2.6"/><path d="M8.5 16.5c.7-1.8 2-2.5 3.5-2.5s2.8.7 3.5 2.5"/></symbol>
+<symbol id="i-id" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2.5"/><circle cx="8.5" cy="11" r="2"/><path d="M5.5 16c.5-1.6 1.7-2.4 3-2.4s2.5.8 3 2.4M14 9h5M14 13h5" /></symbol>
+<symbol id="i-kaaba" viewBox="0 0 24 24"><rect x="5" y="7" width="14" height="12" rx="1.5"/><path d="M5 11h14M9 7l1.5-3h3L15 7"/></symbol>
+<symbol id="i-briefcase" viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="11" rx="2.5"/><path d="M8 8V6a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 13h18"/></symbol>
+<symbol id="i-home" viewBox="0 0 24 24"><path d="M4 11l8-6 8 6"/><path d="M6 10v9a1 1 0 0 0 1 1h10a1 1 0 0 0 1-1v-9"/></symbol>
+<symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H12v17H6.5A2.5 2.5 0 0 0 4 22z"/><path d="M20 5.5A2.5 2.5 0 0 0 17.5 3H12v17h5.5a2.5 2.5 0 0 1 2.5 2"/></symbol>
+<symbol id="i-key" viewBox="0 0 24 24"><circle cx="8" cy="15" r="4"/><path d="M11 12l9-9M17 6l3 3M14 9l2 2"/></symbol>
+<symbol id="i-route" viewBox="0 0 24 24"><circle cx="5" cy="6" r="2"/><circle cx="19" cy="18" r="2"/><path d="M5 8c0 6 14 2 14 8"/></symbol>
+<symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/><path d="M9 12l2 2 4-4"/></symbol>
+<symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></symbol>
+<symbol id="i-headset" viewBox="0 0 24 24"><path d="M4 13v-1a8 8 0 0 1 16 0v1"/><rect x="3" y="13" width="4" height="6" rx="1.5"/><rect x="17" y="13" width="4" height="6" rx="1.5"/><path d="M19 19v.5a3 3 0 0 1-3 3h-2.5"/></symbol>
+<symbol id="i-star" viewBox="0 0 24 24"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.8l-5.2 2.8 1-5.8L3.5 9.7l5.9-.9z"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></symbol>
+<symbol id="i-inbox" viewBox="0 0 24 24"><path d="M4 12h4l1.5 3h5L16 12h4"/><rect x="3" y="6" width="18" height="13" rx="2.5"/></symbol>
+<symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M20 20l-4.8-4.8"/></symbol>
+<symbol id="i-loop" viewBox="0 0 24 24"><path d="M4 12a8 8 0 0 1 14-5.3M20 12a8 8 0 0 1-14 5.3"/><path d="M18 3v4h-4M6 21v-4h4"/></symbol>
+<symbol id="i-gear" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 3v2.2M12 18.8V21M21 12h-2.2M5.2 12H3M18.4 5.6l-1.6 1.6M7.2 16.8l-1.6 1.6M18.4 18.4l-1.6-1.6M7.2 7.2 5.6 5.6"/></symbol>
+<symbol id="i-flag" viewBox="0 0 24 24"><path d="M6 21V4"/><path d="M6 5h11l-2.5 3.5L17 12H6"/></symbol>
+<symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 4l9 16H3z"/><path d="M12 10v4.5M12 17.2v.1"/></symbol>
+<symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+<symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.4M12 19v2.4M4.6 4.6l1.7 1.7M17.7 17.7l1.7 1.7M2.5 12h2.4M19 12h2.4M4.6 19.4l1.7-1.7M17.7 6.3l1.7-1.7"/></symbol>
+<symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.2A8.4 8.4 0 1 1 9.8 4a6.6 6.6 0 0 0 10.2 10.2z"/></symbol>
+<symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-6.5 7-11.5a7 7 0 0 0-14 0C5 14.5 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.4"/></symbol>
+<symbol id="i-phone" viewBox="0 0 24 24"><path d="M6 3h3l1.5 4L8 9c1 3 3 5 6 6l2-2.5 4 1.5v3a2 2 0 0 1-2.2 2C10.8 19 5 13.2 4 6.2A2 2 0 0 1 6 3z"/></symbol>
+<symbol id="i-whatsapp" viewBox="0 0 32 32"><path fill="currentColor" d="M16.02 3C9.4 3 4 8.36 4 15c0 2.36.66 4.56 1.8 6.44L4 29l7.76-1.76A11.9 11.9 0 0 0 16.02 27C22.64 27 28 21.64 28 15S22.64 3 16.02 3zm0 21.8c-2.02 0-3.9-.56-5.5-1.54l-.4-.24-4.6 1.04 1.06-4.48-.26-.42A9.7 9.7 0 0 1 6.2 15c0-5.42 4.4-9.8 9.82-9.8 5.42 0 9.8 4.38 9.8 9.8 0 5.42-4.4 9.8-9.8 9.8zm5.38-7.34c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.24-.46-2.36-1.46-.87-.78-1.46-1.74-1.63-2.04-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.7.62.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35z"/></symbol>
+<symbol id="i-insta" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17" cy="7" r="1"/></symbol>
+<symbol id="i-fb" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><path d="M13.4 20v-6.3h2.1l.3-2.6h-2.4V9.3c0-.7.2-1.2 1.3-1.2h1.2V5.7c-.2 0-1-.1-1.9-.1-1.9 0-3.1 1.1-3.1 3.2v2.4H9v2.6h1.9V20"/></symbol>
+<symbol id="i-tiktok" viewBox="0 0 24 24"><path d="M14 3v10.5a3 3 0 1 1-2.3-2.9M14 3c.4 2.4 2 4 4.5 4.2"/></symbol>
+<symbol id="i-x" viewBox="0 0 24 24"><path d="M4 4l16 16M20 4L4 20"/></symbol>
+<symbol id="i-threads" viewBox="0 0 24 24"><path d="M9 4.5c-3 0-5 2.6-5 7.5s2 7.5 5 7.5c2.6 0 4-1.3 4.6-3.2M9 12.2h5.3c2 0 3.2-1 3.2-2.9 0-2.3-1.8-3.3-4-3.3-2 0-3.3.8-4 2.2"/><path d="M14.4 12.2c0 3-1.2 4.6-3.6 4.6-1.6 0-2.6-.8-2.6-2 0-1.5 1.4-2.2 3.6-2.2"/></symbol>
+<symbol id="i-youtube" viewBox="0 0 24 24"><rect x="2.5" y="5.5" width="19" height="13" rx="4"/><path d="M10.2 9.3l5 2.7-5 2.7z"/></symbol>
+<symbol id="i-snap" viewBox="0 0 24 24"><path d="M12 3.5c2.6 0 4.6 2 4.4 4.8l-.1 2.2c1 .4 1.8.3 2.5 0 .6-.2 1 .3.8 1-.3.7-1.1 1.1-2 1.4.1.6.7 1 1.5 1.2.6.1.6.9 0 1.1-.5.2-1.1.4-1.5.7-.2.2 0 .7-.3 1-.3.4-.8.4-1.4.3-.8-.1-1.6-.1-2.3.5-.8.6-1.7 1.4-3.1 1.4s-2.3-.8-3.1-1.4c-.7-.6-1.5-.6-2.3-.5-.6.1-1.1.1-1.4-.3-.3-.3-.1-.8-.3-1-.4-.3-1-.5-1.5-.7-.6-.2-.6-1 0-1.1.8-.2 1.4-.6 1.5-1.2-.9-.3-1.7-.7-2-1.4-.2-.7.2-1.2.8-1 .7.3 1.5.4 2.5 0l-.1-2.2c-.2-2.8 1.8-4.8 4.4-4.8z"/></symbol>
+<symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+
+<!-- =========================================================
+     PHASE 17 — SERVICE ILLUSTRATIONS (branded compositions)
+     ========================================================= -->
+<linearGradient id="gIllusA" x1="0" y1="0" x2="200" y2="150" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#1a5fd9"/><stop offset="1" stop-color="#0D45A1"/></linearGradient>
+<linearGradient id="gIllusB" x1="0" y1="0" x2="200" y2="150" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#EAF1FC"/><stop offset="1" stop-color="#D7E5FA"/></linearGradient>
+<linearGradient id="gIllusC" x1="0" y1="0" x2="200" y2="150" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#1B2C4F"/><stop offset="1" stop-color="#0E1A33"/></linearGradient>
+<radialGradient id="gGold" cx="50%" cy="30%" r="80%"><stop offset="0" stop-color="#FFE066"/><stop offset="1" stop-color="#FACD04"/></radialGradient>
+
+<symbol id="illus-flight" viewBox="0 0 200 150"><rect width="200" height="150" rx="20" fill="url(#gIllusA)"/><circle cx="164" cy="30" r="16" fill="#fff" opacity=".14"/><circle cx="26" cy="118" r="24" fill="#fff" opacity=".08"/><path d="M28 66c8-6 16-4 20 2M40 60c8-6 16-4 20 2" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".55" fill="none"/><path d="M150 92c8-6 16-4 20 2" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".4" fill="none"/><path d="M46 100l100-46 10 5-88 54-14 3-8-6 20-10z" fill="#fff"/><path d="M62 98l-8 16 10-2 6-10" fill="#FACD04"/><rect x="118" y="30" width="52" height="34" rx="8" fill="#fff" opacity=".95"/><rect x="126" y="38" width="36" height="4" rx="2" fill="#0D45A1" opacity=".5"/><rect x="126" y="46" width="24" height="4" rx="2" fill="#0D45A1" opacity=".3"/><path d="M126 56h36" stroke="#FACD04" stroke-width="3" stroke-linecap="round"/><path d="M20 30h60" stroke="#fff" stroke-width="2" stroke-dasharray="1 8" stroke-linecap="round" opacity=".5"/></symbol>
+
+<symbol id="illus-ground" viewBox="0 0 200 150"><rect width="200" height="150" rx="20" fill="url(#gIllusB)"/><rect x="0" y="98" width="200" height="52" fill="#0D45A1" opacity=".07"/><path d="M0 108h200" stroke="#0D45A1" stroke-width="10" opacity=".12"/><path d="M0 108h200" stroke="#fff" stroke-width="2" stroke-dasharray="10 10"/><g transform="translate(30,52)"><path d="M0 40c0-16 6-24 18-24h44c10 0 16 8 20 20l10 4v14H4v-8z" fill="#0D45A1"/><rect x="8" y="16" width="20" height="14" rx="3" fill="#EAF1FC"/><rect x="34" y="16" width="20" height="14" rx="3" fill="#EAF1FC"/><circle cx="18" cy="56" r="9" fill="#0B1220"/><circle cx="18" cy="56" r="4" fill="#EAF1FC"/><circle cx="70" cy="56" r="9" fill="#0B1220"/><circle cx="70" cy="56" r="4" fill="#EAF1FC"/><rect x="60" y="26" width="14" height="10" rx="2" fill="#FACD04"/></g><path d="M150 60l14-24h14l14 24-6 4-8-14-14 0-8 14z" fill="#0D45A1" opacity=".25"/><circle cx="172" cy="30" r="10" fill="#FACD04" opacity=".85"/></symbol>
+
+<symbol id="illus-bus" viewBox="0 0 200 150"><rect width="200" height="150" rx="20" fill="url(#gIllusA)"/><path d="M0 116h200" stroke="#fff" stroke-width="2" stroke-dasharray="10 10" opacity=".4"/><g transform="translate(36,34)"><rect x="0" y="0" width="128" height="60" rx="14" fill="#fff"/><rect x="10" y="12" width="24" height="18" rx="4" fill="#0D45A1" opacity=".85"/><rect x="40" y="12" width="24" height="18" rx="4" fill="#0D45A1" opacity=".85"/><rect x="70" y="12" width="24" height="18" rx="4" fill="#0D45A1" opacity=".85"/><rect x="100" y="12" width="18" height="18" rx="4" fill="#FACD04"/><rect x="0" y="44" width="128" height="10" fill="#0D45A1" opacity=".12"/><circle cx="26" cy="70" r="11" fill="#0B1220"/><circle cx="26" cy="70" r="5" fill="#fff"/><circle cx="102" cy="70" r="11" fill="#0B1220"/><circle cx="102" cy="70" r="5" fill="#fff"/></g><circle cx="168" cy="26" r="14" fill="#fff" opacity=".14"/><path d="M158 26h20M168 16v20" stroke="#fff" stroke-width="2" opacity=".4"/></symbol>
+
+<symbol id="illus-route" viewBox="0 0 200 150"><rect width="200" height="150" rx="20" fill="url(#gIllusB)"/><path d="M28 118C60 60 100 96 130 50S170 20 176 30" stroke="#0D45A1" stroke-width="3" stroke-dasharray="1 10" stroke-linecap="round" fill="none" opacity=".55"/><g transform="translate(16,98)"><path d="M12 24C12 12 4 8 4 -2a8 8 0 0 1 16 0c0 10-8 14-8 26z" fill="#0D45A1"/><circle cx="12" cy="-2" r="3.4" fill="#fff"/></g><g transform="translate(160,14)"><path d="M12 24C12 12 4 8 4 -2a8 8 0 0 1 16 0c0 10-8 14-8 26z" fill="#FACD04"/><circle cx="12" cy="-2" r="3.4" fill="#241C00"/></g><g transform="translate(78,58)"><rect x="0" y="6" width="40" height="20" rx="6" fill="#0D45A1"/><rect x="6" y="0" width="12" height="10" rx="3" fill="#0D45A1"/><circle cx="8" cy="28" r="6" fill="#0B1220"/><circle cx="32" cy="28" r="6" fill="#0B1220"/></g></symbol>
+
+<symbol id="illus-work-visa" viewBox="0 0 200 150"><rect width="200" height="150" rx="20" fill="url(#gIllusC)"/><rect x="26" y="30" width="82" height="94" rx="10" fill="#EAF1FC"/><circle cx="67" cy="60" r="14" fill="#0D45A1" opacity=".8"/><path d="M50 100c3-12 10-16 17-16s14 4 17 16" stroke="#0D45A1" stroke-width="4" stroke-linecap="round" fill="none" opacity=".8"/><path d="M36 40h30M36 112h62" stroke="#0D45A1" stroke-width="3" stroke-linecap="round" opacity=".35"/><g transform="translate(96,64) rotate(-8)"><rect x="0" y="0" width="70" height="50" rx="8" fill="#fff"/><rect x="10" y="10" width="50" height="6" rx="3" fill="#0D45A1" opacity=".5"/><rect x="10" y="22" width="34" height="6" rx="3" fill="#0D45A1" opacity=".3"/><circle cx="54" cy="36" r="10" fill="none" stroke="#FACD04" stroke-width="3"/><path d="M49 36l3 4 7-8" stroke="#FACD04" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g><rect x="130" y="24" width="40" height="30" rx="6" fill="#fff" opacity=".92"/><path d="M138 40l6-6h4l8 12" stroke="#0D45A1" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+
+<symbol id="illus-family-visa" viewBox="0 0 200 150"><rect width="200" height="150" rx="20" fill="url(#gIllusB)"/><rect x="60" y="24" width="80" height="102" rx="10" fill="#0D45A1"/><circle cx="100" cy="56" r="16" fill="#fff" opacity=".9"/><path d="M78 100c4-14 12-18 22-18s18 4 22 18" stroke="#fff" stroke-width="5" stroke-linecap="round" fill="none" opacity=".9"/><path d="M72 34h56" stroke="#FACD04" stroke-width="3" stroke-linecap="round"/><g fill="#0D45A1"><circle cx="34" cy="46" r="12" opacity=".55"/><circle cx="166" cy="46" r="12" opacity=".55"/><circle cx="30" cy="108" r="10" opacity=".4"/><circle cx="170" cy="108" r="10" opacity=".4"/></g><path d="M100 118l-6 10h12z" fill="#FACD04"/><path d="M92 122c3-4 5-4 8 0 3-4 5-4 8 0-1 5-4 8-8 10-4-2-7-5-8-10z" fill="#FACD04" opacity=".9"/></symbol>
+
+<symbol id="illus-residence" viewBox="0 0 200 150"><rect width="200" height="150" rx="20" fill="url(#gIllusA)"/><g transform="translate(34,26)"><path d="M0 40L58 0l58 40" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/><rect x="10" y="38" width="96" height="62" rx="6" fill="#fff"/><rect x="24" y="52" width="18" height="18" rx="3" fill="#0D45A1" opacity=".7"/><rect x="50" y="52" width="18" height="18" rx="3" fill="#0D45A1" opacity=".7"/><rect x="76" y="52" width="18" height="18" rx="3" fill="#FACD04"/><rect x="46" y="76" width="24" height="24" fill="#0D45A1" opacity=".85"/></g><circle cx="168" cy="34" r="9" fill="#FACD04"/><rect x="164" y="42" width="8" height="20" rx="3" fill="#FACD04"/><rect x="170" y="48" width="8" height="4" rx="2" fill="#FACD04"/></symbol>
+
+<symbol id="illus-hajj" viewBox="0 0 200 150"><rect width="200" height="150" rx="20" fill="url(#gIllusC)"/><path d="M30 122a70 70 0 0 1 140 0z" fill="#fff" opacity=".05"/><g transform="translate(64,34)"><rect x="0" y="0" width="72" height="72" fill="#1B2C4F" stroke="#3a4d78" stroke-width="1"/><rect x="0" y="22" width="72" height="12" fill="url(#gGold)"/><path d="M0 22h72M4 0v22M18 0v22M36 0v22M54 0v22M68 0v22" stroke="#0E1A33" stroke-width="1" opacity=".5"/><rect x="30" y="46" width="12" height="26" fill="#0E1A33"/></g><circle cx="150" cy="30" r="10" fill="url(#gGold)"/><path d="M158 30a8 8 0 1 1-4-13 10 10 0 1 0 4 13z" fill="#1B2C4F"/><circle cx="30" cy="40" r="3" fill="#FACD04" opacity=".8"/><circle cx="46" cy="26" r="2" fill="#FACD04" opacity=".6"/><circle cx="170" cy="70" r="2.5" fill="#FACD04" opacity=".7"/></symbol>
+
+<symbol id="illus-umrah" viewBox="0 0 200 150"><rect width="200" height="150" rx="20" fill="url(#gIllusA)"/><g transform="translate(66,40)"><rect x="0" y="0" width="68" height="64" fill="#16233B"/><rect x="0" y="20" width="68" height="11" fill="url(#gGold)"/><rect x="28" y="40" width="12" height="24" fill="#0E1A33"/></g><path d="M40 118c14-10 32-14 60-14s46 4 60 14" stroke="#fff" stroke-width="4" stroke-linecap="round" fill="none" opacity=".55"/><path d="M50 108c10-6 24-9 50-9s40 3 50 9" stroke="#fff" stroke-width="3" stroke-linecap="round" fill="none" opacity=".35"/><path d="M168 26l3 7 7 3-7 3-3 7-3-7-7-3 7-3z" fill="#FACD04"/><path d="M30 24l2 5 5 2-5 2-2 5-2-5-5-2 5-2z" fill="#fff" opacity=".8"/></symbol>
+
+<symbol id="illus-passport" viewBox="0 0 200 150"><rect width="200" height="150" rx="20" fill="url(#gIllusB)"/><g transform="translate(38,20) rotate(-6)"><rect x="0" y="0" width="70" height="96" rx="6" fill="#0D45A1"/><circle cx="35" cy="30" r="16" fill="none" stroke="#FACD04" stroke-width="2"/><path d="M35 18a12 12 0 0 1 0 24" stroke="#FACD04" stroke-width="1.4" fill="none" opacity=".7"/><rect x="14" y="56" width="42" height="4" rx="2" fill="#fff" opacity=".7"/><rect x="14" y="66" width="30" height="4" rx="2" fill="#fff" opacity=".45"/><rect x="14" y="76" width="36" height="4" rx="2" fill="#fff" opacity=".45"/></g><g transform="translate(96,44) rotate(6)"><rect x="0" y="0" width="70" height="96" rx="6" fill="#fff"/><rect x="12" y="14" width="46" height="34" rx="4" fill="#0D45A1" opacity=".18"/><rect x="12" y="56" width="46" height="4" rx="2" fill="#0D45A1" opacity=".4"/><rect x="12" y="66" width="30" height="4" rx="2" fill="#0D45A1" opacity=".25"/><circle cx="50" cy="80" r="12" fill="none" stroke="#FACD04" stroke-width="3"/><path d="M44 80l4 4 8-9" stroke="#FACD04" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g></symbol>
+
+<symbol id="illus-national-id" viewBox="0 0 200 150"><rect width="200" height="150" rx="20" fill="url(#gIllusC)"/><g transform="translate(30,40) rotate(-4)"><rect x="0" y="0" width="140" height="82" rx="12" fill="#fff"/><rect x="16" y="16" width="36" height="42" rx="6" fill="#0D45A1" opacity=".85"/><rect x="62" y="20" width="62" height="6" rx="3" fill="#0D45A1" opacity=".55"/><rect x="62" y="32" width="46" height="6" rx="3" fill="#0D45A1" opacity=".3"/><rect x="62" y="44" width="52" height="6" rx="3" fill="#0D45A1" opacity=".3"/><g fill="#FACD04"><rect x="16" y="66" width="4" height="4"/><rect x="24" y="66" width="4" height="4"/><rect x="32" y="66" width="8" height="4"/><rect x="44" y="66" width="4" height="4"/><rect x="52" y="66" width="8" height="4"/></g></g><circle cx="164" cy="30" r="18" fill="none" stroke="#FACD04" stroke-width="2" opacity=".8"/><path d="M164 20v10l7 4" stroke="#FACD04" stroke-width="2" fill="none" stroke-linecap="round" opacity=".8"/></symbol>
+
+<symbol id="illus-exam" viewBox="0 0 200 150"><rect width="200" height="150" rx="20" fill="url(#gIllusB)"/><g transform="translate(40,30)"><path d="M60 8C48 2 30 0 18 4v76c12-4 30-2 42 4z" fill="#0D45A1"/><path d="M60 8c12-6 30-8 42-4v76c-12-4-30-2-42 4z" fill="#125FDD"/><path d="M26 22h26M26 34h22M26 46h26" stroke="#fff" stroke-width="2.4" stroke-linecap="round" opacity=".7"/><path d="M94 22h26M94 34h22M94 46h26" stroke="#fff" stroke-width="2.4" stroke-linecap="round" opacity=".7"/></g><g transform="translate(150,80) rotate(20)"><rect x="0" y="0" width="10" height="46" rx="3" fill="#FACD04"/><path d="M0 0l5-10 5 10z" fill="#5B4400"/></g><circle cx="40" cy="108" r="9" fill="none" stroke="#0D45A1" stroke-width="3" opacity=".5"/><path d="M35 108l3 3 7-7" stroke="#0D45A1" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/></symbol>
+
+<symbol id="illus-car-rental" viewBox="0 0 200 150"><rect width="200" height="150" rx="20" fill="url(#gIllusA)"/><path d="M0 116h200" stroke="#fff" stroke-width="2" stroke-dasharray="10 10" opacity=".4"/><g transform="translate(28,54)"><path d="M6 40V26l10-20a10 10 0 0 1 9-5h44a10 10 0 0 1 9 5l10 20v14" fill="#fff"/><path d="M0 40h100v14a4 4 0 0 1-4 4h-6a4 4 0 0 1-4-4v-4H14v4a4 4 0 0 1-4 4H4a4 4 0 0 1-4-4z" fill="#fff"/><circle cx="20" cy="40" r="8" fill="#0B1220"/><circle cx="80" cy="40" r="8" fill="#0B1220"/></g><g transform="translate(150,26)"><circle cx="0" cy="10" r="10" fill="#FACD04"/><circle cx="0" cy="10" r="4" fill="#241C00"/><rect x="-3" y="18" width="6" height="20" rx="3" fill="#FACD04"/></g></symbol>
+
+<symbol id="illus-jobs" viewBox="0 0 200 150"><rect width="200" height="150" rx="20" fill="url(#gIllusC)"/><g fill="#243863" opacity=".9"><rect x="18" y="70" width="18" height="56"/><rect x="40" y="50" width="18" height="76"/><rect x="62" y="86" width="18" height="40"/></g><g transform="translate(96,58)"><rect x="0" y="14" width="70" height="46" rx="8" fill="#fff"/><rect x="24" y="0" width="22" height="18" rx="4" fill="none" stroke="#fff" stroke-width="5"/><rect x="0" y="30" width="70" height="8" fill="#FACD04"/></g><path d="M158 100l14-18 12 8 14-24" stroke="#FACD04" stroke-width="3.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M188 62h10v10" stroke="#FACD04" stroke-width="3.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+
+<symbol id="illus-aden-trip" viewBox="0 0 200 150"><rect width="200" height="150" rx="20" fill="url(#gIllusA)"/>
+<path d="M22 108C55 60 88 92 112 58S158 22 178 34" stroke="#fff" stroke-width="3" stroke-dasharray="1 9" stroke-linecap="round" fill="none" opacity=".5"/>
+<g transform="translate(10,90)"><path d="M12 24C12 12 4 8 4 -2a8 8 0 0 1 16 0c0 10-8 14-8 26z" fill="#fff" opacity=".9"/><circle cx="12" cy="-2" r="3.2" fill="#0D45A1"/></g>
+<g transform="translate(160,16)"><path d="M12 24C12 12 4 8 4 -2a8 8 0 0 1 16 0c0 10-8 14-8 26z" fill="#FACD04"/><circle cx="12" cy="-2" r="3.2" fill="#241C00"/></g>
+<text x="8" y="128" fill="#fff" opacity=".8" font-size="11" font-family="sans-serif">SANAA</text>
+<text x="150" y="16" fill="#FACD04" opacity=".95" font-size="11" font-family="sans-serif">ADEN</text>
+<g transform="translate(58,54) rotate(-5)"><rect x="0" y="0" width="52" height="70" rx="6" fill="#fff"/><circle cx="26" cy="24" r="11" fill="none" stroke="#0D45A1" stroke-width="2"/><path d="M26 15a8 8 0 0 1 0 18" stroke="#0D45A1" stroke-width="1.2" fill="none" opacity=".6"/><rect x="10" y="42" width="32" height="3.4" rx="1.7" fill="#0D45A1" opacity=".55"/><rect x="10" y="50" width="22" height="3.4" rx="1.7" fill="#0D45A1" opacity=".35"/><rect x="10" y="58" width="26" height="3.4" rx="1.7" fill="#0D45A1" opacity=".35"/></g>
+<g transform="translate(104,66) rotate(6)"><rect x="0" y="0" width="60" height="40" rx="6" fill="#0D45A1"/><rect x="8" y="8" width="16" height="16" rx="3" fill="#EAF1FC"/><rect x="30" y="10" width="22" height="3.4" rx="1.7" fill="#EAF1FC" opacity=".8"/><rect x="30" y="18" width="16" height="3.4" rx="1.7" fill="#EAF1FC" opacity=".5"/><g fill="#FACD04"><rect x="8" y="28" width="3" height="3"/><rect x="14" y="28" width="3" height="3"/><rect x="20" y="28" width="6" height="3"/></g></g>
+</symbol>
+
+<symbol id="logo-mark" viewBox="0 0 117.366 79.018">
+<path fill="currentColor" d="M60.876,18.876c-1.148-1.525-3.345-1.413-4.385-0.019l-4.754,6.373c-1.049,1.406-1.891,3.561-1.906,5.416
+	l-0.194,24.74c-0.1,12.81-9.315,23.667-22.326,23.633l-9.684-0.026l-5.7-8.496l-0.015-11.334l27.507-13.58l0.049-16.501
+	l0.107-8.674L56.92,6.796c-1.973-1.316-2.404-3.652-1.149-5.321c1.393-1.853,3.965-1.941,5.487-0.375
+	c1.623,1.669,1.291,4.249-0.811,5.695l17.301,13.6l0.128,17.55l0.09,7.646l27.439,13.596l-0.007,11.365l-5.707,8.458l-10.18-0.017
+	c-11.546-0.019-21.514-9.551-21.642-21.198l-0.293-26.77c-0.026-2.387-1.044-4.635-2.403-6.44L60.876,18.876z M26.947,69.738
+	c6.851-0.094,12.087-5.807,12.408-12.407c0.107-2.208,0.061-4.172,0.039-6.452L16.567,62.228L16.6,69.88L26.947,69.738z
+	 M100.698,69.874l-0.041-7.735L78.102,50.981c-0.07,2.328-0.159,4.367-0.028,6.687c0.353,6.282,5.391,11.908,11.759,12.018
+	L100.698,69.874z"/>
+<path fill="currentColor" d="M38.931,39.621l-11.34,5.81c-3.317,1.517-5.482,4.383-5.871,8.192l-9.77,4.869l-8.997-30.18
+	c-1.292-0.126-2.403-0.645-2.729-1.438c-0.505-1.228-0.112-2.543,0.721-3.123c1.032-0.718,2.449-0.587,3.21,0.134
+	c0.925,0.877,1.04,2.127,0.283,3.529l16.649,9.998l17.859-9.951c0.179,3.033,0.2,5.893,0.096,8.911L38.931,39.621z"/>
+<path fill="currentColor" d="M90.165,45.614l-11.676-5.913l-0.132-12.26l17.892,9.97l16.659-9.99c-0.631-1.231-0.647-2.464,0.066-3.307
+	c0.772-0.912,2.156-1.167,3.349-0.424c0.737,0.459,1.275,1.688,0.939,2.841c-0.297,1.019-1.481,1.668-2.866,1.777l-8.983,30.161
+	l-9.732-4.756C95.281,50.116,93.334,47.219,90.165,45.614z"/>
+<path fill="currentColor" d="M68.21,78.313l-9.549-5.423l-9.542,5.437c-0.168-1.178-0.192-2.553,0.036-3.584l9.54-8.403l9.56,8.472
+	L68.21,78.313z"/>
+<path fill="currentColor" d="M61.513,32.177c-1.961-0.581-3.486-0.9-5.548,0.064l-1.953-3.597c2.928-1.529,6.123-1.53,9.302-0.078
+	L61.513,32.177z"/>
+</symbol>
+<symbol id="logo-full" viewBox="0 0 359.503 81.716">
+<g>
+	<path fill="currentColor" d="M98.508,29.378l-0.037,10.225c-0.013,3.67-3.081,7.014-6.988,7.021l-36.418,0.068l-7.336-1.185l-7.972,1.17
+		L9.641,46.672c-0.805,4.933-4.705,7.598-9.574,7.316l0.015-3.506c3.68,0.273,6.612-1.925,6.646-5.608l0.128-13.71l3.24-0.068
+		l0.033,11.985l32.656-0.075c-3.36-3.326-4.131-7.843-1.389-11.386c2.929-3.786,8.575-4.426,12.355-1.608
+		c2.193,1.635,3.2,3.984,3.171,6.503c-0.03,2.616-1.284,4.803-3.606,6.555l21.374,0.021l0.023-10.717l3.146-0.003l0.019,10.71
+		l7.371-0.002l0.034-10.682l3.177-0.035l0.034,10.668c1.151,0.051,2.331,0.075,3.54-0.089c1.748-0.238,3.255-1.891,3.273-3.731
+		l0.092-9.768L98.508,29.378z M52.036,40.227c2.088-1.74,2.229-4.576,0.554-6.524c-2.095-2.437-5.845-2.548-8.172-0.337
+		c-1.882,1.789-2.005,4.667-0.218,6.581c0.949,1.016,2.192,1.673,3.537,2.31C49.299,41.78,50.769,41.283,52.036,40.227z"/>
+	<path fill="currentColor" d="M206.561,43.053l13.826-0.027c-2.141-0.832-4.336-1.249-5.911-3.052c-2.975-3.406-2.724-8.845,0.754-11.837
+		c2.841-2.444,7.246-2.603,10.25-0.405c3.925,2.873,3.617,8.91,3.302,13.38c-0.219,3.107-2.766,5.497-5.936,5.495l-16.461-0.011
+		c-3.28-0.002-5.386-2.581-5.821-6.012c-3.918,3.731-8.208,6.047-13.594,6.052l-30.08,0.03c-1.79,0.002-3.092-1.296-3.093-3.015
+		l-0.006-21.571c1.063-0.107,1.982-0.109,3.207-0.012l0.022,21.024l30.573-0.112c4.132-0.015,7.887-1.846,10.631-4.549
+		c-2.576-1.277-4.652-2.453-6.681-4.019l-4.987-3.849l2.017-2.684c6.452,4.924,11.009,9.365,19.577,9.257l0.072,3.308l-4.282,0.126
+		C204.024,41.793,205.077,43.056,206.561,43.053z M225.678,40.754c0.229-4.143,0.387-10.391-4.343-10.979
+		c-2.044-0.254-4.199,0.543-5.135,2.465c-1.438,2.953,0.249,6.2,3.375,7.181C221.574,40.047,223.495,40.376,225.678,40.754z"/>
+	<path fill="currentColor" d="M146.364,47.025c-3.754-0.256-7.427-1.267-11.102-0.864l-5.084,0.557l-8.233-0.094
+		c-1.197-0.014-2.154-0.811-2.674-2.049c-2.221,1.931-5.031,2.631-8.163,1.689c-2.389-0.719-4.657-2.827-5.271-5.754
+		c-1.146-5.461,2.254-10.845,7.943-10.983l5.325-0.13l0.109-3.381l3.199,0.021l0.021,17.03l10.697,0.021l0.114-7.262
+		c0.073-4.619,4.251-7.678,8.717-7.332c4.419,0.342,7.316,3.829,7.601,8.201C149.809,40.458,149.067,44.063,146.364,47.025z
+		 M145.133,43.315c2.22-3.917,1.657-9.625-2.201-10.986c-1.74-0.614-3.508-0.46-4.906,0.794c-2.322,2.083-1.752,6.532-1.72,9.398
+		L145.133,43.315z M119.102,40.939l0.057-8.043c-3.702-0.28-9.003-0.319-10.104,3.838c-0.543,2.049-0.155,4.058,1.558,5.33
+		C113.065,43.886,117.11,43.592,119.102,40.939z"/>
+	<path fill="currentColor" d="M103.098,81.681c-0.265-5.846,0.275-11.364-0.354-17.74c-1.969,6.015-3.109,11.674-4.728,17.706
+		l-3.957,0.012l-4.647-17.719c-0.633,6.067-0.128,11.509-0.334,17.663l-3.547,0.046l-0.006-20.634l6.671-0.021l3.849,15.919
+		l3.943-15.93l6.646,0.008l0.011,20.642L103.098,81.681z"/>
+	<path fill="currentColor" d="M160.362,81.716l-2.7-9.187l-4.306,0.023l-0.056,9.163l-3.554-0.115l0.011-20.602l9.974,0.065
+		c2.721,0.018,4.784,2.447,5.129,4.653c0.45,2.881-0.914,5.359-3.68,6.453l2.922,9.451L160.362,81.716z M159.419,69.151
+		c1.402-0.024,1.997-1.829,1.869-2.753c-0.162-1.169-1.169-2.149-2.494-2.147l-5.454,0.011l0.026,4.992L159.419,69.151z"/>
+	<path fill="currentColor" d="M63.87,81.622l-3.558,0.069l-0.062-9.149l-7.21-0.005l-0.028,9.126l-3.599-0.026l0.01-20.621l3.576-0.023
+		l0.046,8.208l7.216,0.022l0.026-8.074c1.061-0.175,2.338-0.188,3.579-0.051L63.87,81.622z"/>
+	<path fill="currentColor" d="M39.898,70.614L47,81.575l-4.312,0.112l-5.48-8.547c-0.16-0.25-0.555-0.574-0.78-0.726
+		c-0.223-0.15-1.155,0.211-1.156,0.537l-0.025,8.663l-3.596,0.033l-0.004-20.577l3.575-0.043l0.107,8.142
+		c0.007,0.532,1.576-0.014,1.891-0.464l5.368-7.681l4.261,0.096L39.898,70.614z"/>
+	<path fill="currentColor" d="M120.483,75.018l-6.029-0.068l-1.7,6.733l-3.665-0.084l5.386-20.561l5.935-0.023l5.364,20.599l-3.58,0.098
+		L120.483,75.018z M119.631,71.693c-0.789-3.139-1.15-5.026-2.211-7.883c-1.156,2.957-1.564,5.216-2.187,7.955L119.631,71.693z"/>
+	<path fill="currentColor" d="M77.799,75.011l-6.114-0.018l-1.638,6.675l-3.675-0.039l5.377-20.59l5.92-0.069l5.384,20.584l-3.601,0.136
+		L77.799,75.011z M76.905,71.718c-0.741-3.001-1.128-5.079-2.242-7.873c-1.112,2.91-1.556,5.229-2.083,7.906L76.905,71.718z"/>
+	<path fill="currentColor" d="M23.897,75.023l-6.077-0.046l-1.664,6.7l-3.683-0.05l5.396-20.609l5.907-0.046l5.388,20.603l-3.605,0.124
+		L23.897,75.023z M23.041,71.739c-0.741-2.868-1.133-5.072-2.26-7.891c-1.11,2.911-1.57,5.232-2.109,7.894L23.041,71.739z"/>
+	<path fill="currentColor" d="M177.695,75.025l-6.104-0.041l-1.619,6.686l-3.698-0.052l5.391-20.581l5.916-0.065l5.378,20.6l-3.594,0.134
+		L177.695,75.025z M176.823,71.708c-0.894-2.998-0.899-5.199-2.384-7.779l-2.085,7.819L176.823,71.708z"/>
+	<polygon fill="currentColor" points="213.358,72.54 205.374,72.54 205.37,78.408 214.134,78.44 214.166,81.689 201.927,81.695 
+		201.916,60.993 214.116,60.972 214.182,64.224 205.38,64.269 205.38,69.401 213.299,69.43 	"/>
+	<path fill="currentColor" d="M195.561,61.232c1.308-0.341,2.515-0.305,3.785-0.102l-4.765,20.547l-6.326,0.002l-4.847-20.576
+		c1.323-0.109,2.332-0.118,3.715-0.029l3.873,16.773c0.048,0.21,0.267,0.529,0.326,0.614c0.083,0.12,0.537-0.268,0.606-0.584
+		L195.561,61.232z"/>
+	<polygon fill="currentColor" points="11.482,69.42 11.494,72.526 3.546,72.545 3.52,81.653 0.008,81.664 0,60.989 12.273,60.979 
+		12.282,64.241 3.549,64.256 3.548,69.41 	"/>
+	<path fill="currentColor" d="M141.859,81.623l-3.592,0.054l-0.03-17.402l-5.26-0.046l0.023-3.242l13.968-0.017
+		c0.193,0.977,0.215,2.134,0.136,3.26l-5.239,0.041L141.859,81.623z"/>
+	<path fill="currentColor" d="M229.913,78.427l0.04,3.257l-12.44,0.012l-0.005-20.611c1.202-0.081,2.237-0.084,3.573-0.02l0.037,17.357
+		L229.913,78.427z"/>
+	<g>
+		<path fill="currentColor" d="M303.013,18.876c-1.148-1.525-3.345-1.413-4.385-0.019l-4.754,6.373c-1.049,1.406-1.891,3.561-1.906,5.416
+			l-0.194,24.74c-0.1,12.81-9.315,23.667-22.326,23.633l-9.684-0.026l-5.7-8.496l-0.015-11.334l27.507-13.58l0.049-16.501
+			l0.107-8.674l17.345-13.612c-1.973-1.316-2.404-3.652-1.149-5.321c1.393-1.853,3.965-1.941,5.487-0.375
+			c1.623,1.669,1.291,4.249-0.811,5.695l17.301,13.6l0.128,17.55l0.09,7.646l27.439,13.596l-0.007,11.365l-5.707,8.458l-10.18-0.017
+			c-11.546-0.019-21.514-9.551-21.642-21.198l-0.294-26.77c-0.026-2.387-1.044-4.635-2.403-6.44L303.013,18.876z M269.084,69.738
+			c6.851-0.094,12.087-5.807,12.408-12.407c0.107-2.208,0.061-4.172,0.039-6.452l-22.826,11.349l0.033,7.653L269.084,69.738z
+			 M342.835,69.874l-0.041-7.735l-22.555-11.158c-0.07,2.328-0.159,4.367-0.028,6.687c0.353,6.282,5.391,11.908,11.759,12.018
+			L342.835,69.874z"/>
+		<path fill="currentColor" d="M281.068,39.621l-11.34,5.81c-3.317,1.517-5.482,4.383-5.871,8.192l-9.77,4.869l-8.997-30.18
+			c-1.292-0.126-2.403-0.645-2.729-1.438c-0.505-1.228-0.112-2.543,0.721-3.123c1.032-0.718,2.449-0.587,3.21,0.134
+			c0.925,0.877,1.04,2.127,0.283,3.529l16.649,9.998l17.859-9.951c0.179,3.033,0.2,5.893,0.096,8.911L281.068,39.621z"/>
+		<path fill="currentColor" d="M332.302,45.614l-11.676-5.913l-0.132-12.26l17.892,9.97l16.659-9.99
+			c-0.631-1.231-0.647-2.464,0.066-3.307c0.772-0.912,2.156-1.167,3.349-0.424c0.737,0.459,1.275,1.688,0.939,2.841
+			c-0.297,1.019-1.481,1.668-2.866,1.777l-8.983,30.161l-9.732-4.756C337.418,50.116,335.471,47.219,332.302,45.614z"/>
+		<path fill="currentColor" d="M310.347,78.313l-9.549-5.423l-9.542,5.437c-0.168-1.178-0.192-2.553,0.035-3.584l9.54-8.403l9.56,8.472
+			L310.347,78.313z"/>
+		<path fill="currentColor" d="M303.65,32.177c-1.961-0.581-3.486-0.9-5.548,0.064l-1.953-3.597c2.928-1.529,6.123-1.53,9.302-0.078
+			L303.65,32.177z"/>
+	</g>
+	<path fill="currentColor" d="M220.007,19.148c1.098-0.379,2.255,0.246,2.613,1.128c0.406,1.001-0.175,2.2-1.136,2.545
+		c-0.919,0.33-2.126-0.077-2.52-0.765C218.343,20.972,218.635,19.621,220.007,19.148z"/>
+	<path fill="currentColor" d="M200.316,25.494c1.136-0.375,2.279,0.203,2.642,1.119c0.391,0.986-0.149,2.172-1.141,2.545
+		c-0.865,0.325-2.136-0.047-2.499-0.752C198.767,27.335,198.971,25.938,200.316,25.494z"/>
+	<path fill="currentColor" d="M49.207,24.556c-1.467,0.353-2.475-0.35-2.675-1.371c-0.23-1.173,0.403-2.305,1.871-2.369
+		c0.95-0.041,1.911,0.621,2.111,1.491C50.706,23.143,50.197,24.318,49.207,24.556z"/>
+	<path fill="currentColor" d="M112.242,19.089c0.918-0.237,2.055,0.321,2.307,1.073c0.354,1.056-0.131,2.202-1.052,2.467
+		c-1.054,0.304-2.231-0.057-2.533-1.051C110.663,20.584,111.037,19.401,112.242,19.089z"/>
+	<path fill="currentColor" d="M117.553,19.099c0.975-0.177,2.058,0.594,2.166,1.271c0.202,1.263-0.373,2.2-1.429,2.347
+		c-0.945,0.132-1.98-0.302-2.233-1.142C115.739,20.517,116.111,19.361,117.553,19.099z"/>
+</g>
+</symbol>
+</defs>
+</svg>
+
+<!-- =========================================================
+     HEADER
+     ========================================================= -->
+<header>
+  <div class="container nav-wrap">
+    <a href="#" class="brand">
+      <svg class="logo-full" viewBox="0 0 359.503 81.716" role="img" aria-label="فخامة سفر"><use href="#logo-full"/></svg>
+    </a>
+    <nav class="links">
+      <a href="#" data-i18n="nav_home">الرئيسية</a>
+      <a href="#services" data-i18n="nav_services">الخدمات</a>
+      <a href="#tracking" data-i18n="nav_tracking">تتبع الطلب</a>
+      <a href="#contact" data-i18n="nav_contact">تواصل معنا</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="lang-toggle" id="langToggle">EN</button>
+      <button class="icon-toggle" id="themeToggle" aria-label="toggle theme">
+        <svg class="icon" id="themeIcon"><use href="#i-moon"/></svg>
+      </button>
+      <a href="#tracking" class="btn btn-primary btn-sm" data-i18n="nav_cta">اطلب الآن</a>
+      <button class="burger" id="mobileMenuBtn" aria-label="فتح القائمة" aria-expanded="false" aria-controls="mobileDrawer">
+        <svg class="icon"><use href="#i-menu"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- =========================================================
+     MOBILE NAVIGATION DRAWER
+     ========================================================= -->
+<div class="mobile-drawer-overlay" id="mobileDrawerOverlay">
+  <div class="mobile-drawer" id="mobileDrawer" role="dialog" aria-modal="true" aria-label="القائمة">
+    <div class="mobile-drawer-head">
+      <svg class="logo-full" viewBox="0 0 359.503 81.716" role="img" aria-label="فخامة سفر" style="height:26px"><use href="#logo-full"/></svg>
+      <button class="mobile-drawer-close" id="mobileDrawerClose" aria-label="إغلاق القائمة"><svg class="icon"><use href="#i-x"/></svg></button>
+    </div>
+    <nav>
+      <a href="#" data-i18n="nav_home">الرئيسية</a>
+      <a href="#services" data-i18n="nav_services">الخدمات</a>
+      <a href="#offers" data-i18n="nav_offers">العروض</a>
+      <a href="#tracking" data-i18n="nav_tracking">تتبع الطلب</a>
+      <a href="#about" data-i18n="nav_about">من نحن</a>
+      <a href="#contact" data-i18n="nav_contact">تواصل معنا</a>
+    </nav>
+    <a href="#tracking" class="btn btn-primary" data-i18n="nav_cta">اطلب الآن</a>
+    <div class="mobile-drawer-foot">
+      <p data-i18n="footer_contact">تواصل معنا</p>
+      <div class="social-row">
+        <a href="https://facebook.com/fakhmatravel" target="_blank" rel="noopener" aria-label="Facebook"><svg class="icon"><use href="#i-fb"/></svg></a>
+        <a href="https://instagram.com/fakhmatravel" target="_blank" rel="noopener" aria-label="Instagram"><svg class="icon"><use href="#i-insta"/></svg></a>
+        <a href="https://threads.com/@fakhmatravel" target="_blank" rel="noopener" aria-label="Threads"><svg class="icon"><use href="#i-threads"/></svg></a>
+        <a href="https://tiktok.com/@fakhmatravel" target="_blank" rel="noopener" aria-label="TikTok"><svg class="icon"><use href="#i-tiktok"/></svg></a>
+        <a href="https://youtube.com/@fakhmatravel" target="_blank" rel="noopener" aria-label="YouTube"><svg class="icon"><use href="#i-youtube"/></svg></a>
+        <a href="https://snapchat.com/add/fakhama.safar" target="_blank" rel="noopener" aria-label="Snapchat"><svg class="icon"><use href="#i-snap"/></svg></a>
+        <a href="https://x.com/fakhmatravel" target="_blank" rel="noopener" aria-label="X"><svg class="icon"><use href="#i-x"/></svg></a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- =========================================================
+     HERO — BENTO GRID
+     ========================================================= -->
+<section class="hero">
+  <div class="container">
+    <div class="hero-top reveal">
+      <span class="eyebrow"><svg class="icon" style="width:15px;height:15px"><use href="#i-shield"/></svg> <span data-i18n="hero_eyebrow">خدمة سفر بإدارة بشرية موثوقة</span></span>
+      <h1 data-i18n="hero_title">سفرك <em>بفخامة</em>، ومعاملاتك بين أيدٍ خبيرة</h1>
+      <p data-i18n="hero_sub">لا حجز آلي — ترسل طلبك، ويتولى فريقنا المختص كل التفاصيل، وتتابع حالة طلبك خطوة بخطوة حتى الإنجاز.</p>
+    </div>
+
+    <div class="bento">
+      <!-- Dynamic featured-service card — sourced live from SERVICES_DATA (see script near end of file) -->
+      <div class="bento-card card-promo reveal" id="heroPromoCard" data-svc="aden-trip" role="button" tabindex="0">
+        <div class="hero-feat-inner" id="heroFeatInner">
+          <h3 id="heroPromoTitle"></h3>
+          <p id="heroPromoDesc"></p>
+          <a href="#services" class="btn btn-gold btn-sm" style="width:fit-content" id="heroPromoCta" data-i18n="feat_cta">تفاصيل الخدمة</a>
+        </div>
+      </div>
+
+      <!-- Quick request card w/ tabs (interactive widgets) -->
+      <div class="bento-card card-request reveal">
+        <div class="request-tabs">
+          <button class="request-tab active" data-tab="transport"><svg class="icon"><use href="#i-bus"/></svg><span data-i18n="tab_transport">نقل بري</span></button>
+          <button class="request-tab" data-tab="visa"><svg class="icon"><use href="#i-passport"/></svg><span data-i18n="tab_visa">تأشيرة زيارة</span></button>
+          <button class="request-tab" data-tab="flight"><svg class="icon"><use href="#i-plane"/></svg><span data-i18n="tab_flight">طيران</span></button>
+          <button class="request-tab" data-tab="car"><svg class="icon"><use href="#i-car"/></svg><span data-i18n="tab_car">تأجير سيارة</span></button>
+        </div>
+
+        <!-- Ground transport -->
+        <div class="request-panel active" id="panel-transport">
+          <div class="route-preview">
+            <svg class="icon" style="width:14px;height:14px"><use href="#i-route"/></svg>
+            <span data-i18n="route_live_label">وجهات متاحة الآن:</span>
+            <span class="rp-type" id="rpTypeGround" data-words="صنعاء ← عدن,صنعاء ← تعز,عدن ← المكلا,تعز ← إب,صنعاء ← مكة المكرمة,عدن ← الرياض,تعز ← جدة"></span>
+          </div>
+          <div class="field-row">
+            <div class="field"><label data-i18n="lbl_from">من</label>
+              <select id="groundFrom">
+                <optgroup data-i18n-label="grp_yemen" label="اليمن">
+                  <option selected data-i18n="city_sanaa">صنعاء</option>
+                  <option data-i18n="city_aden">عدن</option>
+                  <option data-i18n="city_taiz">تعز</option>
+                  <option data-i18n="city_ibb">إب</option>
+                  <option data-i18n="city_mukalla">المكلا</option>
+                  <option data-i18n="city_marib">مأرب</option>
+                  <option data-i18n="city_hodeidah">الحديدة</option>
+                  <option data-i18n="city_dhamar">ذمار</option>
+                </optgroup>
+                <optgroup data-i18n-label="grp_saudi" label="السعودية">
+                  <option data-i18n="city_makkah">مكة المكرمة</option>
+                  <option data-i18n="city_madinah">المدينة المنورة</option>
+                  <option data-i18n="city_jeddah">جدة</option>
+                  <option data-i18n="city_riyadh">الرياض</option>
+                  <option data-i18n="city_dammam">الدمام</option>
+                  <option data-i18n="city_abha">أبها</option>
+                  <option data-i18n="city_jazan">جازان</option>
+                  <option data-i18n="city_najran">نجران</option>
+                </optgroup>
+              </select>
+            </div>
+            <div class="field"><label data-i18n="lbl_to">إلى</label>
+              <select id="groundTo">
+                <optgroup data-i18n-label="grp_yemen" label="اليمن">
+                  <option data-i18n="city_sanaa">صنعاء</option>
+                  <option selected data-i18n="city_aden">عدن</option>
+                  <option data-i18n="city_taiz">تعز</option>
+                  <option data-i18n="city_ibb">إب</option>
+                  <option data-i18n="city_mukalla">المكلا</option>
+                  <option data-i18n="city_marib">مأرب</option>
+                  <option data-i18n="city_hodeidah">الحديدة</option>
+                  <option data-i18n="city_dhamar">ذمار</option>
+                </optgroup>
+                <optgroup data-i18n-label="grp_saudi" label="السعودية">
+                  <option data-i18n="city_makkah">مكة المكرمة</option>
+                  <option data-i18n="city_madinah">المدينة المنورة</option>
+                  <option data-i18n="city_jeddah">جدة</option>
+                  <option data-i18n="city_riyadh">الرياض</option>
+                  <option data-i18n="city_dammam">الدمام</option>
+                  <option data-i18n="city_abha">أبها</option>
+                  <option data-i18n="city_jazan">جازان</option>
+                  <option data-i18n="city_najran">نجران</option>
+                </optgroup>
+              </select>
+            </div>
+          </div>
+          <div class="field-row">
+            <div class="field"><label data-i18n="lbl_date">التاريخ</label><input type="date" id="groundDate"></div>
+            <div class="field"><label data-i18n="lbl_passengers_opt">عدد الركاب (اختياري)</label><input type="number" min="1" placeholder="—" id="groundPassengers"></div>
+          </div>
+          <button class="btn btn-primary btn-block btn-sm request-submit" data-i18n="btn_send_request" id="transportSubmitBtn">إرسال طلب تمهيدي</button>
+          <p class="request-note" data-i18n="request_note">لا يوجد دفع إلكتروني — سيتواصل معك أحد موظفينا لتأكيد التفاصيل.</p>
+        </div>
+
+        <!-- Family visit visa -->
+        <div class="request-panel" id="panel-visa">
+          <div class="field"><label data-i18n="lbl_relation">صلة القرابة</label></div>
+          <div class="relation-grid" id="relationGrid">
+            <div class="relation-pill" data-rel="father" data-i18n="rel_father">الأب</div>
+            <div class="relation-pill" data-rel="mother" data-i18n="rel_mother">الأم</div>
+            <div class="relation-pill" data-rel="brother" data-i18n="rel_brother">أخ</div>
+            <div class="relation-pill" data-rel="sister" data-i18n="rel_sister">أخت</div>
+            <div class="relation-pill" data-rel="wife" data-i18n="rel_wife">الزوجة</div>
+            <div class="relation-pill" data-rel="multi" data-i18n="rel_multi">عدة زوار</div>
+            <div class="relation-pill" data-rel="other" data-i18n="rel_other">صلة قرابة أخرى</div>
+          </div>
+
+          <div class="reveal-fields" id="revealOtherRelation">
+            <div class="field"><label data-i18n="lbl_relation_other">اكتب صلة القرابة</label><input type="text" id="otherRelationInput" placeholder="—"></div>
+          </div>
+
+          <div class="reveal-fields" id="revealSingle">
+            <div class="visa-section-title"><svg class="icon" style="width:13px;height:13px"><use href="#i-home"/></svg><span data-i18n="sec_host">بيانات المستضيف داخل المملكة</span></div>
+            <div class="field"><label data-i18n="lbl_host_name">الاسم الكامل للمستضيف</label><input type="text" id="hostNameSingle" placeholder="—"></div>
+            <div class="field"><label data-i18n="lbl_host_doc_type">نوع وثيقة المستضيف</label>
+              <select id="hostIdTypeSingle">
+                <option value="id" data-i18n="opt_host_id_national">رقم الهوية / الإقامة</option>
+                <option value="passport" data-i18n="opt_host_id_passport">رقم جواز السفر</option>
+              </select>
+            </div>
+            <div class="field"><label data-i18n="lbl_host_doc_number">رقم الوثيقة</label><input type="text" id="hostIdNumberSingle" placeholder="—"></div>
+            <div class="field"><label data-i18n="lbl_phone">رقم الجوال</label><input type="tel" id="hostPhoneSingle" placeholder="7XXXXXXXX"></div>
+
+            <div class="visa-section-title"><svg class="icon" style="width:13px;height:13px"><use href="#i-passport"/></svg><span data-i18n="sec_visitor">بيانات طالب التأشيرة (الزائر)</span></div>
+            <div class="field"><label data-i18n="lbl_visitor_name">الاسم الكامل لطالب التأشيرة كما هو في الجواز</label><input type="text" id="visitorNameSingle" placeholder="—"></div>
+            <div class="field"><label data-i18n="lbl_passport_no">رقم جواز السفر</label><input type="text" id="visitorPassportSingle" placeholder="—"></div>
+            <div class="field"><label data-i18n="lbl_nationality">الجنسية</label><input type="text" id="visitorNationalitySingle" placeholder="—"></div>
+          </div>
+
+          <div class="reveal-fields" id="revealMulti">
+            <div class="visa-section-title"><svg class="icon" style="width:13px;height:13px"><use href="#i-home"/></svg><span data-i18n="sec_host">بيانات المستضيف داخل المملكة</span></div>
+            <div class="field"><label data-i18n="lbl_host_name">الاسم الكامل للمستضيف</label><input type="text" id="hostNameMulti" placeholder="—"></div>
+            <div class="field"><label data-i18n="lbl_host_doc_type">نوع وثيقة المستضيف</label>
+              <select id="hostIdTypeMulti">
+                <option value="id" data-i18n="opt_host_id_national">رقم الهوية / الإقامة</option>
+                <option value="passport" data-i18n="opt_host_id_passport">رقم جواز السفر</option>
+              </select>
+            </div>
+            <div class="field"><label data-i18n="lbl_host_doc_number">رقم الوثيقة</label><input type="text" id="hostIdNumberMulti" placeholder="—"></div>
+            <div class="field"><label data-i18n="lbl_phone">رقم الجوال</label><input type="tel" id="hostPhoneMulti" placeholder="7XXXXXXXX"></div>
+
+            <div class="visa-section-title"><svg class="icon" style="width:13px;height:13px"><use href="#i-passport"/></svg><span data-i18n="sec_visitors_multi">بيانات طالبي التأشيرة (الزوار)</span></div>
+            <div class="field"><label data-i18n="lbl_count">عدد الزوار</label>
+              <select id="visitorsCountMulti">
+                <option value="1">1</option>
+                <option value="2" selected>2</option>
+                <option value="3">3</option>
+                <option value="4">4</option>
+                <option value="5">5</option>
+              </select>
+            </div>
+            <div id="multiVisitorsFields"></div>
+          </div>
+
+          <div class="field"><label data-i18n="lbl_track_phone">رقم الهاتف لمتابعة الطلب</label><input type="tel" id="trackPhone" placeholder="7XXXXXXXX"></div>
+
+          <button class="btn btn-primary btn-block btn-sm request-submit" data-i18n="btn_send_request" id="visaSubmitBtn">إرسال طلب تمهيدي</button>
+          <p class="request-note" data-i18n="request_note">لا يوجد دفع إلكتروني — سيتواصل معك أحد موظفينا لتأكيد التفاصيل.</p>
+        </div>
+
+        <!-- Flights -->
+        <div class="request-panel" id="panel-flight">
+          <div class="route-preview">
+            <svg class="icon" style="width:14px;height:14px"><use href="#i-plane"/></svg>
+            <span data-i18n="route_live_label2">رحلات مطلوبة الآن:</span>
+            <span class="rp-type" id="rpTypeFlight" data-words="صنعاء ← جدة,عدن ← الرياض,صنعاء ← القاهرة,عدن ← جدة,صنعاء ← الرياض"></span>
+          </div>
+          <div class="field-row">
+            <div class="field"><label data-i18n="lbl_from">من</label>
+              <select id="flightFrom">
+                <option data-i18n="airport_sanaa">مطار صنعاء الدولي (SAH)</option>
+                <option data-i18n="airport_aden">مطار عدن الدولي (ADE)</option>
+              </select>
+            </div>
+            <div class="field"><label data-i18n="lbl_to">إلى</label>
+              <select id="flightTo">
+                <option data-i18n="airport_jeddah">مطار جدة (JED)</option>
+                <option data-i18n="airport_riyadh">مطار الرياض (RUH)</option>
+                <option data-i18n="airport_cairo">مطار القاهرة (CAI)</option>
+              </select>
+            </div>
+          </div>
+          <div class="field"><label data-i18n="lbl_date">تاريخ السفر</label><input type="date" id="flightDate"></div>
+          <button class="btn btn-primary btn-block btn-sm request-submit" data-i18n="btn_send_request" id="flightSubmitBtn">إرسال طلب تمهيدي</button>
+          <p class="request-note" data-i18n="request_note">لا يوجد دفع إلكتروني — سيتواصل معك أحد موظفينا لتأكيد التفاصيل.</p>
+        </div>
+
+        <!-- Car rental -->
+        <div class="request-panel" id="panel-car">
+          <div class="route-preview">
+            <svg class="icon" style="width:14px;height:14px"><use href="#i-car"/></svg>
+            <span data-i18n="car_scope_label">التأجير متاح داخل اليمن فقط</span>
+          </div>
+          <div class="field-row">
+            <div class="field"><label data-i18n="lbl_pickup_city">مدينة الاستلام</label>
+              <select id="carPickupCity">
+                <option selected data-i18n="city_sanaa">صنعاء</option>
+                <option data-i18n="city_aden">عدن</option>
+                <option data-i18n="city_taiz">تعز</option>
+                <option data-i18n="city_ibb">إب</option>
+                <option data-i18n="city_mukalla">المكلا</option>
+                <option data-i18n="city_marib">مأرب</option>
+                <option data-i18n="city_hodeidah">الحديدة</option>
+                <option data-i18n="city_dhamar">ذمار</option>
+              </select>
+            </div>
+            <div class="field"><label data-i18n="lbl_destination_city">مدينة الوجهة</label>
+              <select id="carDestCity">
+                <option data-i18n="city_sanaa">صنعاء</option>
+                <option selected data-i18n="city_aden">عدن</option>
+                <option data-i18n="city_taiz">تعز</option>
+                <option data-i18n="city_ibb">إب</option>
+                <option data-i18n="city_mukalla">المكلا</option>
+                <option data-i18n="city_marib">مأرب</option>
+                <option data-i18n="city_hodeidah">الحديدة</option>
+                <option data-i18n="city_dhamar">ذمار</option>
+              </select>
+            </div>
+          </div>
+          <div class="field-row">
+            <div class="field"><label data-i18n="lbl_pickup_date">تاريخ الاستلام</label><input type="date" id="carPickupDate"></div>
+            <div class="field"><label data-i18n="lbl_return_date">تاريخ التسليم</label><input type="date" id="carReturnDate"></div>
+          </div>
+          <div class="field-row">
+            <div class="field"><label data-i18n="lbl_vehicle">نوع المركبة</label>
+              <select id="carVehicle"><option data-i18n="veh_economy">اقتصادية</option><option data-i18n="veh_suv">دفع رباعي</option><option data-i18n="veh_vip">VIP</option></select>
+            </div>
+            <div class="field"><label data-i18n="lbl_passengers_opt">عدد الركاب (اختياري)</label><input type="number" min="1" placeholder="—" id="carPassengers"></div>
+          </div>
+          <button class="btn btn-primary btn-block btn-sm request-submit" data-i18n="btn_send_request" id="carSubmitBtn">إرسال طلب تمهيدي</button>
+          <p class="request-note" data-i18n="request_note">لا يوجد دفع إلكتروني — سيتواصل معك أحد موظفينا لتأكيد التفاصيل.</p>
+        </div>
+      </div>
+
+      <!-- Featured service -->
+      <div class="bento-card card-row3 card-feature reveal">
+        <div class="badge-row">
+          <div class="icon-tile"><svg class="icon"><use href="#i-briefcase"/></svg></div>
+        </div>
+        <h4 data-i18n="feat_title">تأشيرة العمل السعودية</h4>
+        <p data-i18n="feat_desc">إجراءات كاملة لاستخراج تأشيرات العمل مع متابعة أصحاب العمل والكفالة.</p>
+        <a href="#services" class="btn btn-ghost btn-sm" style="width:fit-content" data-i18n="feat_cta">تفاصيل الخدمة</a>
+      </div>
+
+      <!-- Trust / stats card -->
+      <div class="bento-card card-row3 reveal">
+        <div class="icon-tile"><svg class="icon"><use href="#i-shield"/></svg></div>
+        <h4 data-i18n="trust_title">موثوقية أكثر من 12 عامًا</h4>
+        <div class="stat-block">
+          <div><div class="num">40K+</div><div class="lbl" data-i18n="stat_1">طلب منجز</div></div>
+          <div><div class="num">98%</div><div class="lbl" data-i18n="stat_2">رضا العملاء</div></div>
+          <div><div class="num">24/7</div><div class="lbl" data-i18n="stat_3">دعم متواصل</div></div>
+        </div>
+      </div>
+
+      <!-- Offer countdown card -->
+      <div class="bento-card card-row3 card-offer reveal" style="--offer-img:url('https://images.pexels.com/photos/35761/pexels-photo-35761.jpeg?auto=compress&cs=tinysrgb&w=900')">
+        <div class="icon-tile"><svg class="icon"><use href="#i-clock"/></svg></div>
+        <h4 data-i18n="cd_title">عرض التذاكر لموسم الحج ينتهي قريبًا</h4>
+        <div class="countdown" id="countdown">
+          <div class="cd-box"><b id="cd-d">00</b><span data-i18n="cd_days">يوم</span></div>
+          <div class="cd-box"><b id="cd-h">00</b><span data-i18n="cd_hours">ساعة</span></div>
+          <div class="cd-box"><b id="cd-m">00</b><span data-i18n="cd_min">دقيقة</span></div>
+          <div class="cd-box"><b id="cd-s">00</b><span data-i18n="cd_sec">ثانية</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =========================================================
+     SERVICES
+     ========================================================= -->
+<section id="services">
+  <div class="float-blob b1" aria-hidden="true"></div>
+  <div class="float-blob b2" aria-hidden="true"></div>
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow" data-i18n="services_eyebrow">خدماتنا</span>
+      <h2 data-i18n="services_title">كل ما يحتاجه سفرك في مكان واحد</h2>
+      <p data-i18n="services_sub">أرسل طلبك لأي خدمة أدناه وسنتولى إجراءاته بالكامل حتى الإنجاز.</p>
+    </div>
+    <div class="svc-groups" id="svcGrid">
+      <!-- Group 1: Visas & International Travel -->
+      <div class="svc-group">
+        <div class="svc-group-head reveal">
+          <h3><svg class="icon"><use href="#i-passport"/></svg> <span data-i18n="grp1_title">التأشيرات والسفر الدولي</span></h3>
+          <span class="svc-group-count" data-i18n="grp1_count">6 خدمات</span>
+        </div>
+        <div class="svc-row">
+          <!-- Flagship service — larger bento tile, but proportionate to the grid, not a dominant full-width banner -->
+          <div class="svc-card svc-card-lg reveal" data-svc="hajj-umrah" tabindex="0" role="button">
+            <!-- data-admin-image: swap this slot for a real photo (Umrah/Kaaba) from the admin panel -->
+            <div class="svc-media" data-admin-image="hajj-umrah"><img loading="lazy" decoding="async" class="svc-illus" src="https://images.pexels.com/photos/12721555/pexels-photo-12721555.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="الكعبة المشرفة وحشود الحجاج"></div>
+            <div class="svc-icon-badge"><svg class="icon"><use href="#i-kaaba"/></svg></div>
+            <div class="svc-body">
+              <span class="svc-tag" data-i18n="svc_tag_trust">✦ الأكثر ثقة</span>
+              <h4 data-i18n="svc1_t">الحج والعمرة</h4>
+              <p data-i18n="svc1_d">باقات حج وعمرة متكاملة من التأشيرة إلى السكن القريب من الحرمين الشريفين، بمتابعة كاملة خطوة بخطوة.</p>
+              <span class="svc-cta" data-i18n="svc_more">تفاصيل الخدمة <svg class="icon"><use href="#i-arrow"/></svg></span>
+            </div>
+          </div>
+          <div class="svc-card reveal" data-svc="flights" tabindex="0" role="button">
+            <div class="svc-media" data-admin-image="flights"><img loading="lazy" decoding="async" class="svc-illus" src="assets/images/flights.jpg" alt="حجز تذاكر الطيران"></div>
+            <div class="svc-icon-badge"><svg class="icon"><use href="#i-plane"/></svg></div>
+            <div class="svc-body">
+              <h4 data-i18n="svc2_t">حجز تذاكر الطيران</h4>
+              <p data-i18n="svc2_d">حجز تذاكر داخلية ودولية مع اختيار أفضل الأسعار والمواعيد، وإصدار فوري بعد التأكيد.</p>
+              <span class="svc-cta" data-i18n="svc_more">تفاصيل الخدمة <svg class="icon"><use href="#i-arrow"/></svg></span>
+            </div>
+          </div>
+          <div class="svc-card svc-card-lg reveal" data-svc="aden-trip" tabindex="0" role="button">
+            <div class="svc-media" data-admin-image="aden-trip"><img loading="lazy" decoding="async" class="svc-illus" src="assets/images/aden-trip.jpg" alt="خدمات الجواز والوثائق"></div>
+            <div class="svc-icon-badge"><svg class="icon"><use href="#i-route"/></svg></div>
+            <div class="svc-body">
+              <span class="svc-tag" data-i18n="svc_tag_allin1">✦ خدمة متكاملة</span>
+              <h4 data-i18n="svc3_t">رحلات يومية + الجوازات والبطاقات الذكية</h4>
+              <p data-i18n="svc3_d">رحلات منظمة لإنجاز معاملات إصدار وتجديد جواز السفر والبطاقة الذكية، مع متابعة كاملة حتى إتمام الإجراءات.</p>
+              <span class="svc-cta" data-i18n="svc_more">تفاصيل الخدمة <svg class="icon"><use href="#i-arrow"/></svg></span>
+            </div>
+          </div>
+          <div class="svc-card reveal" data-svc="work-visa" tabindex="0" role="button">
+            <div class="svc-media" data-admin-image="work-visa"><img loading="lazy" decoding="async" class="svc-illus" src="assets/images/work-visa.jpg" alt="تأشيرات العمل في المملكة"></div>
+            <div class="svc-icon-badge"><svg class="icon"><use href="#i-briefcase"/></svg></div>
+            <div class="svc-body">
+              <h4 data-i18n="svc4_t">تأشيرات العمل في المملكة</h4>
+              <p data-i18n="svc4_d">متابعة كاملة لإجراءات التأشيرة مع صاحب العمل والكفالة حتى إنجازها بسلاسة.</p>
+              <span class="svc-cta" data-i18n="svc_more">تفاصيل الخدمة <svg class="icon"><use href="#i-arrow"/></svg></span>
+            </div>
+          </div>
+          <div class="svc-card reveal" data-svc="family-visa" tabindex="0" role="button">
+            <div class="svc-media" data-admin-image="family-visa"><img loading="lazy" decoding="async" class="svc-illus" src="assets/images/family-visa.jpg" alt="تأشيرات الزيارة العائلية"></div>
+            <div class="svc-icon-badge"><svg class="icon"><use href="#i-passport"/></svg></div>
+            <div class="svc-body">
+              <h4 data-i18n="svc5_t">تأشيرات الزيارة العائلية</h4>
+              <p data-i18n="svc5_d">إجراءات كاملة لاستقدام الأهل بحسب صلة القرابة.</p>
+              <span class="svc-cta" data-i18n="svc_more">تفاصيل الخدمة <svg class="icon"><use href="#i-arrow"/></svg></span>
+            </div>
+          </div>
+          <div class="svc-card reveal" data-svc="household-visa" tabindex="0" role="button">
+            <div class="svc-media" data-admin-image="household-visa"><img loading="lazy" decoding="async" class="svc-illus" src="assets/images/household-visa.jpg" alt="تأشيرات العمالة المنزلية"></div>
+            <div class="svc-icon-badge"><svg class="icon"><use href="#i-home"/></svg></div>
+            <div class="svc-body">
+              <h4 data-i18n="svc12_t">تأشيرات السائق الخاص والعامل المنزلي</h4>
+              <p data-i18n="svc12_d">إصدار تأشيرات السائق الخاص والعامل المنزلي عبر منصة مساند، مع متابعة كاملة للإجراءات حتى إنجاز المعاملة.</p>
+              <span class="svc-cta" data-i18n="svc_more">تفاصيل الخدمة <svg class="icon"><use href="#i-arrow"/></svg></span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Group 2: Ground Transport & Mobility -->
+      <div class="svc-group">
+        <div class="svc-group-head reveal">
+          <h3><svg class="icon"><use href="#i-bus"/></svg> <span data-i18n="grp2_title">التنقل والنقل البري</span></h3>
+          <span class="svc-group-count" data-i18n="grp2_count">4 خدمات</span>
+        </div>
+        <div class="svc-row">
+          <div class="svc-card svc-card-lg reveal" data-svc="saudi-trips" tabindex="0" role="button">
+            <div class="svc-media" data-admin-image="saudi-trips"><img loading="lazy" decoding="async" class="svc-illus" src="assets/images/saudi-trips.jpg" alt="رحلات يومية إلى السعودية"></div>
+            <div class="svc-icon-badge"><svg class="icon"><use href="#i-bus"/></svg></div>
+            <div class="svc-body">
+              <h4 data-i18n="svc6_t">رحلات يومية إلى السعودية</h4>
+              <p data-i18n="svc6_d">خطوط نقل يومية منتظمة بين اليمن والسعودية بمواعيد ثابتة ومريحة.</p>
+              <span class="svc-cta" data-i18n="svc_more">تفاصيل الخدمة <svg class="icon"><use href="#i-arrow"/></svg></span>
+            </div>
+          </div>
+          <div class="svc-card reveal" data-svc="group-transport" tabindex="0" role="button">
+            <div class="svc-media" data-admin-image="group-transport"><img loading="lazy" decoding="async" class="svc-illus" src="assets/images/group-transport.jpg" alt="النقل الجماعي والباصات"></div>
+            <div class="svc-icon-badge"><svg class="icon"><use href="#i-bus"/></svg></div>
+            <div class="svc-body">
+              <h4 data-i18n="svc8_t">النقل الجماعي والباصات</h4>
+              <p data-i18n="svc8_d">رحلات جماعية منظمة لعدد كبير من المسافرين.</p>
+              <span class="svc-cta" data-i18n="svc_more">تفاصيل الخدمة <svg class="icon"><use href="#i-arrow"/></svg></span>
+            </div>
+          </div>
+          <div class="svc-card reveal" data-svc="car-rental" tabindex="0" role="button">
+            <div class="svc-media" data-admin-image="car-rental"><img loading="lazy" decoding="async" class="svc-illus" src="assets/images/car-rental.webp" alt="تأجير السيارات"></div>
+            <div class="svc-icon-badge"><svg class="icon"><use href="#i-key"/></svg></div>
+            <div class="svc-body">
+              <h4 data-i18n="svc7_t">تأجير السيارات</h4>
+              <p data-i18n="svc7_d">مركبات اقتصادية وعائلية وفاخرة بأسعار واضحة.</p>
+              <span class="svc-cta" data-i18n="svc_more">تفاصيل الخدمة <svg class="icon"><use href="#i-arrow"/></svg></span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Group 3: Support Services -->
+      <div class="svc-group">
+        <div class="svc-group-head reveal">
+          <h3><svg class="icon"><use href="#i-briefcase"/></svg> <span data-i18n="grp3_title">خدمات مساندة</span></h3>
+          <span class="svc-group-count" data-i18n="grp3_count">خدمتان</span>
+        </div>
+        <div class="svc-row">
+          <div class="svc-card reveal" data-svc="exam" tabindex="0" role="button">
+            <div class="svc-media" data-admin-image="exam"><img loading="lazy" decoding="async" class="svc-illus" src="https://images.pexels.com/photos/6684209/pexels-photo-6684209.jpeg?auto=compress&cs=tinysrgb&w=1000" alt="حجز مواعيد الاختبارات المهنية"></div>
+            <div class="svc-icon-badge"><svg class="icon"><use href="#i-book"/></svg></div>
+            <div class="svc-body">
+              <h4 data-i18n="svc10_t">حجز مواعيد الاختبارات المهنية</h4>
+              <p data-i18n="svc10_d">حجز مواعيد الاختبارات والتصنيفات المهنية المطلوبة لسوق العمل الخارجي.</p>
+              <span class="svc-cta" data-i18n="svc_more">تفاصيل الخدمة <svg class="icon"><use href="#i-arrow"/></svg></span>
+            </div>
+          </div>
+          <div class="svc-card reveal" data-svc="jobs" tabindex="0" role="button">
+            <div class="svc-media" data-admin-image="jobs"><img loading="lazy" decoding="async" class="svc-illus" src="https://images.pexels.com/photos/4487382/pexels-photo-4487382.jpeg?auto=compress&cs=tinysrgb&w=1000" alt="فرص عمل للمقيمين في السعودية"></div>
+            <div class="svc-icon-badge"><svg class="icon"><use href="#i-briefcase"/></svg></div>
+            <div class="svc-body">
+              <h4 data-i18n="svc11_t">فرص عمل للمقيمين في السعودية</h4>
+              <p data-i18n="svc11_d">ربط الباحثين عن عمل بفرص موثوقة للمقيمين داخل السعودية.</p>
+              <span class="svc-cta" data-i18n="svc_more">تفاصيل الخدمة <svg class="icon"><use href="#i-arrow"/></svg></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Service detail modal -->
+    <div class="svc-modal-overlay" id="svcModalOverlay">
+      <div class="svc-modal" role="dialog" aria-modal="true" aria-labelledby="svcModalTitle">
+        <button class="svc-modal-close" id="svcModalClose" aria-label="إغلاق"><svg class="icon"><use href="#i-x"/></svg></button>
+        <div class="svc-modal-hero">
+          <img loading="lazy" decoding="async" class="svc-illus" id="svcModalIllus" src="assets/images/flights.jpg" alt="">
+          <div class="svc-modal-hero-badge" id="svcModalBadge"><svg class="icon"><use href="#i-plane"/></svg></div>
+        </div>
+        <div class="svc-modal-body">
+          <h3 id="svcModalTitle"></h3>
+          <p class="svc-modal-desc" id="svcModalDesc"></p>
+
+          <!-- lightweight request form — replaces the old long info sections -->
+          <div class="trk-form" id="svcModalFormWrap">
+            <div class="trk-field">
+              <label>الاسم الكامل</label>
+              <div class="trk-input-wrap">
+                <svg class="icon"><use href="#i-id"/></svg>
+                <input type="text" id="svcFormName" placeholder="اكتب اسمك الرباعي">
+              </div>
+            </div>
+            <div class="trk-field">
+              <label>رقم الهاتف</label>
+              <div class="trk-input-wrap">
+                <svg class="icon"><use href="#i-phone"/></svg>
+                <input type="tel" id="svcFormPhone" placeholder="مثال: 7XXXXXXXX">
+              </div>
+            </div>
+            <div id="svcModalDynamicFields"></div>
+            <button type="button" class="btn btn-primary btn-block" id="svcModalCta">إرسال الطلب</button>
+          </div>
+
+          <!-- loading state -->
+          <div class="trk-loading" id="svcModalLoading" style="display:none">
+            <div class="trk-spinner"></div>
+            <p>جارٍ إرسال طلبك...</p>
+          </div>
+
+          <!-- success state -->
+          <div class="trk-result" id="svcModalSuccess">
+            <div class="trk-result-head">
+              <div>
+                <h4>تم إرسال طلبك بنجاح</h4>
+                <span class="trk-req-no" id="svcModalDoneNo">—</span>
+              </div>
+            </div>
+            <div class="trk-status-card">
+              <div class="trk-status-icon"><svg class="icon"><use href="#i-check"/></svg></div>
+              <div class="trk-status-text">
+                <b>تم الاستلام</b>
+                <span>سيتواصل معك فريقنا قريبًا لإكمال الإجراءات</span>
+              </div>
+            </div>
+            <div class="trk-modal-foot">
+              <button class="btn btn-ghost btn-sm" id="svcModalAnother">إرسال طلب آخر</button>
+              <button class="btn btn-primary btn-sm" id="svcModalDoneClose">تم</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =========================================================
+     WHY CHOOSE US
+     ========================================================= -->
+<section id="why" style="background:var(--surface-2)">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow" data-i18n="why_eyebrow">لماذا فخامة سفر</span>
+      <h2 data-i18n="why_title">فريق بشري حقيقي خلف كل طلب</h2>
+    </div>
+    <div class="why-grid">
+      <div class="why-card reveal"><div class="icon-tile"><svg class="icon"><use href="#i-headset"/></svg></div><h4 data-i18n="why1_t">متابعة شخصية</h4><p data-i18n="why1_d">موظف مختص يتابع طلبك من الاستلام وحتى الإنجاز.</p></div>
+      <div class="why-card reveal"><div class="icon-tile"><svg class="icon"><use href="#i-shield"/></svg></div><h4 data-i18n="why2_t">إجراءات موثوقة</h4><p data-i18n="why2_d">شراكات رسمية مع الجهات المعتمدة لضمان صحة كل معاملة.</p></div>
+      <div class="why-card reveal"><div class="icon-tile"><svg class="icon"><use href="#i-loop"/></svg></div><h4 data-i18n="why3_t">تتبع لحظي</h4><p data-i18n="why3_d">تعرف على حالة طلبك في أي وقت برقم الطلب الخاص بك.</p></div>
+      <div class="why-card reveal"><div class="icon-tile"><svg class="icon"><use href="#i-star"/></svg></div><h4 data-i18n="why4_t">خدمة فاخرة</h4><p data-i18n="why4_d">تجربة مصممة لتشعرك بالراحة من أول تواصل حتى السفر.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- =========================================================
+     OFFERS
+     ========================================================= -->
+<section id="offers">
+  <div class="float-blob b1" aria-hidden="true"></div>
+  <div class="float-blob b2" aria-hidden="true"></div>
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow" data-i18n="offers_eyebrow">عروض حصرية</span>
+      <h2 data-i18n="offers_title">عروض هذا الموسم</h2>
+    </div>
+    <div class="offers-grid">
+      <div class="offer-card blue reveal">
+        <img loading="lazy" decoding="async" class="offer-img" src="https://images.pexels.com/photos/16012748/pexels-photo-16012748.jpeg?auto=compress&cs=tinysrgb&w=900" alt="">
+        <div class="offer-scrim"></div>
+        <span class="tag" data-i18n="off1_tag">الأكثر طلبًا</span>
+        <h4 data-i18n="off1_t">باقة عمرة العائلات</h4>
+        <p data-i18n="off1_d">تأشيرة + نقل + سكن قريب من الحرم بأسعار مخفضة.</p>
+        <a href="#" class="btn btn-gold btn-sm" style="width:fit-content" data-i18n="off_cta">اطلب العرض</a>
+      </div>
+      <div class="offer-card gold reveal">
+        <img loading="lazy" decoding="async" class="offer-img" src="https://images.pexels.com/photos/5625713/pexels-photo-5625713.jpeg?auto=compress&cs=tinysrgb&w=900" alt="">
+        <div class="offer-scrim"></div>
+        <span class="tag" data-i18n="off2_tag">لفترة محدودة</span>
+        <h4 data-i18n="off2_t">تأشيرة عمل + تذكرة</h4>
+        <p data-i18n="off2_d">خصم خاص على تجهيز تأشيرة العمل مع حجز الطيران.</p>
+        <a href="#" class="btn btn-gold btn-sm" style="width:fit-content" data-i18n="off_cta">اطلب العرض</a>
+      </div>
+      <div class="offer-card blue reveal">
+        <img loading="lazy" decoding="async" class="offer-img" src="https://images.pexels.com/photos/15734265/pexels-photo-15734265.jpeg?auto=compress&cs=tinysrgb&w=900" alt="">
+        <div class="offer-scrim"></div>
+        <span class="tag" data-i18n="off3_tag">جديد</span>
+        <h4 data-i18n="off3_t">نقل مجاني للمطار</h4>
+        <p data-i18n="off3_d">مع كل حجز تأشيرة عائلية، احصل على توصيل مجاني للمطار.</p>
+        <a href="#" class="btn btn-gold btn-sm" style="width:fit-content" data-i18n="off_cta">اطلب العرض</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =========================================================
+     MOST REQUESTED
+     ========================================================= -->
+<section style="background:var(--surface-2)">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow" data-i18n="mr_eyebrow">الأكثر طلبًا</span>
+      <h2 data-i18n="mr_title">خدمات يثق بها عملاؤنا كل أسبوع</h2>
+    </div>
+    <div class="mr-scroll">
+      <div class="mr-card reveal"><div class="mr-thumb" style="background:linear-gradient(135deg,#0D45A1,#125FDD)"><svg class="icon" style="stroke:#fff"><use href="#i-kaaba"/></svg></div><div class="mr-body"><h5 data-i18n="mr1">باقات العمرة</h5><span data-i18n="mr_requests">+320 طلب هذا الشهر</span></div></div>
+      <div class="mr-card reveal"><div class="mr-thumb" style="background:linear-gradient(135deg,#12203d,#0b1220)"><svg class="icon" style="stroke:var(--accent)"><use href="#i-briefcase"/></svg></div><div class="mr-body"><h5 data-i18n="mr2">تأشيرة العمل</h5><span data-i18n="mr_requests2">+280 طلب هذا الشهر</span></div></div>
+      <div class="mr-card reveal"><div class="mr-thumb" style="background:linear-gradient(135deg,#1a5fd9,#0D45A1)"><svg class="icon" style="stroke:#fff"><use href="#i-passport"/></svg></div><div class="mr-body"><h5 data-i18n="mr3">التأشيرة العائلية</h5><span data-i18n="mr_requests3">+210 طلب هذا الشهر</span></div></div>
+      <div class="mr-card reveal"><div class="mr-thumb" style="background:linear-gradient(135deg,#0D45A1,#125FDD)"><svg class="icon" style="stroke:#fff"><use href="#i-bus"/></svg></div><div class="mr-body"><h5 data-i18n="mr4">حجوزات الباصات</h5><span data-i18n="mr_requests4">+190 طلب هذا الشهر</span></div></div>
+      <div class="mr-card reveal"><div class="mr-thumb" style="background:linear-gradient(135deg,#12203d,#0b1220)"><svg class="icon" style="stroke:var(--accent)"><use href="#i-plane"/></svg></div><div class="mr-body"><h5 data-i18n="mr5">تذاكر الطيران</h5><span data-i18n="mr_requests5">+400 طلب هذا الشهر</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- =========================================================
+     REQUEST PROCESS — TIMELINE (signature element)
+     ========================================================= -->
+<!-- anchor kept so any #tracking links still land near the top of viewport; the interface itself lives in the floating button + modal below -->
+<span id="tracking" style="position:relative; top:-90px; display:block; height:0;"></span>
+
+<!-- Floating track-request button -->
+<button class="trk-float-btn" id="trkFloatBtn" type="button" aria-haspopup="dialog" aria-controls="trkOverlay">
+  <svg class="icon"><use href="#i-search"/></svg>
+  <span data-i18n="trk_float_label">تتبع الطلب</span>
+</button>
+
+<!-- Tracking modal: single compact window (form → result) -->
+<div class="trk-overlay" id="trkOverlay">
+  <div class="trk-modal" role="dialog" aria-modal="true" aria-label="تتبع الطلب">
+    <button class="trk-modal-close" id="trkModalClose" aria-label="إغلاق"><svg class="icon"><use href="#i-x"/></svg></button>
+
+    <!-- form view -->
+    <div class="trk-form" id="trkForm">
+      <div class="trk-form-head">
+        <div class="trk-head-icon"><svg class="icon"><use href="#i-shield"/></svg></div>
+        <div>
+          <h3 data-i18n="trk_title">تتبع طلبك</h3>
+          <p data-i18n="trk_sub">تابع حالة طلبك بسهولة</p>
+        </div>
+      </div>
+
+      <div class="trk-field">
+        <label data-i18n="trk_lbl_service">نوع الخدمة</label>
+        <div class="trk-select-wrap">
+          <svg class="icon"><use href="#i-briefcase"/></svg>
+          <select id="trkServiceSelect">
+            <option value="" disabled selected data-i18n="trk_ph_service">اختر نوع الخدمة</option>
+            <option value="work-visa" data-i18n="trk_svc_work">تأشيرة العمل السعودية</option>
+            <option value="family-visa" data-i18n="trk_svc_family">تأشيرة الزيارة العائلية</option>
+            <option value="umrah" data-i18n="trk_svc_umrah">تأشيرة العمرة</option>
+            <option value="flight" data-i18n="trk_svc_flight">تذاكر الطيران</option>
+            <option value="car" data-i18n="trk_svc_car">تأجير سيارة</option>
+            <option value="passport" data-i18n="trk_svc_passport">خدمات الجوازات</option>
+          </select>
+          <svg class="icon trk-select-chevron"><use href="#i-arrow"/></svg>
+        </div>
+      </div>
+
+      <div class="trk-field">
+        <label data-i18n="trk_lbl_method">طريقة البحث</label>
+        <div class="trk-select-wrap">
+          <svg class="icon"><use href="#i-search"/></svg>
+          <select id="trkMethodSelect">
+            <option value="" disabled selected data-i18n="trk_ph_method">اختر طريقة البحث</option>
+            <option value="request" data-i18n="trk_method_req">رقم الطلب</option>
+            <option value="passport" data-i18n="trk_method_pass">رقم الجواز</option>
+            <option value="phone" data-i18n="trk_method_phone">رقم الهاتف</option>
+            <option value="name" data-i18n="trk_method_name">الاسم الرباعي</option>
+          </select>
+          <svg class="icon trk-select-chevron"><use href="#i-arrow"/></svg>
+        </div>
+      </div>
+
+      <div class="trk-field" id="trkInputField" style="display:none">
+        <label id="trkInputLabel">—</label>
+        <div class="trk-input-wrap">
+          <svg class="icon" id="trkInputIcon"><use href="#i-search"/></svg>
+          <input type="text" id="trkNumberInput" placeholder="—">
+        </div>
+      </div>
+
+      <button class="btn btn-primary btn-block" id="trkSubmit" data-i18n="trk_submit">تتبع الطلب</button>
+    </div>
+
+    <!-- loading view -->
+    <div class="trk-loading" id="trkLoading" style="display:none">
+      <div class="trk-spinner"></div>
+      <p data-i18n="trk_loading">جارٍ التحقق من بيانات طلبك...</p>
+    </div>
+
+    <!-- result view -->
+    <div class="trk-result" id="trkResult">
+      <div class="trk-result-head">
+        <div>
+          <h4 id="trkResSvcName">—</h4>
+          <span class="trk-req-no" id="trkResReqNo">—</span>
+        </div>
+      </div>
+
+      <div class="trk-status-card">
+        <div class="trk-status-icon"><svg class="icon" id="trkResStatusIcon"><use href="#i-loop"/></svg></div>
+        <div class="trk-status-text">
+          <b id="trkResStatus">—</b>
+          <span id="trkResStatusDesc">—</span>
+        </div>
+      </div>
+
+      <div class="trk-detail-grid">
+        <div><label data-i18n="trk_lbl_submitted">تاريخ الإرسال</label><b id="trkResSubmitted">—</b></div>
+        <div><label data-i18n="trk_lbl_updated">آخر تحديث</label><b id="trkResUpdated">—</b></div>
+      </div>
+
+      <div class="trk-admin-note" id="trkAdminNote" style="display:none">
+        <svg class="icon"><use href="#i-alert"/></svg>
+        <span id="trkAdminNoteText"></span>
+      </div>
+
+      <div class="trk-modal-foot">
+        <button class="btn btn-ghost btn-sm" id="trkTrackAnother" data-i18n="trk_another">تتبع طلب آخر</button>
+        <a href="#contact" class="btn btn-primary btn-sm" id="trkCallUs" data-i18n="trk_call">تواصل مع فريقنا</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- =========================================================
+     TESTIMONIALS
+     ========================================================= -->
+<section id="about" style="background:var(--surface-2)">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow" data-i18n="testi_eyebrow">آراء عملائنا</span>
+      <h2 data-i18n="testi_title">ثقة يبنيها كل طلب ننجزه</h2>
+    </div>
+    <div class="testi-grid">
+      <div class="testi-card reveal">
+        <div class="stars">★★★★★</div>
+        <p data-i18n="t1">تابعوا معاملة تأشيرة العمل خطوة بخطوة وأبلغوني بكل تحديث. تجربة مريحة فعلًا.</p>
+        <div class="testi-who"><div class="testi-avatar">م.س</div><div><b data-i18n="t1n">محمد سالم</b><span data-i18n="t1r">تأشيرة عمل، جدة</span></div></div>
+      </div>
+      <div class="testi-card reveal">
+        <div class="stars">★★★★★</div>
+        <p data-i18n="t2">رتبوا رحلة العمرة كاملة لعائلتنا، من التأشيرة إلى السكن. خدمة راقية فعلًا.</p>
+        <div class="testi-who"><div class="testi-avatar">هـ.ع</div><div><b data-i18n="t2n">هدى علي</b><span data-i18n="t2r">باقة عمرة عائلية</span></div></div>
+      </div>
+      <div class="testi-card reveal">
+        <div class="stars">★★★★★</div>
+        <p data-i18n="t3">تتبع الطلب بالرقم كان مريحًا جدًا، عرفت كل مرحلة بدقة قبل التسليم.</p>
+        <div class="testi-who"><div class="testi-avatar">ع.ن</div><div><b data-i18n="t3n">عبدالله ناصر</b><span data-i18n="t3r">تأشيرة زيارة عائلية</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =========================================================
+     FAQ
+     ========================================================= -->
+<section id="visas">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow" data-i18n="faq_eyebrow">أسئلة شائعة</span>
+      <h2 data-i18n="faq_title">لديك سؤال؟ لدينا إجابة</h2>
+    </div>
+    <div class="faq-list">
+      <details class="faq-item reveal"><summary><span data-i18n="faq1_q">هل يمكنني الحجز والدفع مباشرة عبر الموقع؟</span><svg class="icon"><use href="#i-x"/></svg></summary><div class="faq-body" data-i18n="faq1_a">لا، فخامة سفر منصة طلبات وليست حجزًا آليًا. ترسل طلبك عبر النموذج المخصص لكل خدمة، ويتواصل معك فريقنا لإتمام الإجراءات والدفع بالطريقة المناسبة.</div></details>
+      <details class="faq-item reveal"><summary><span data-i18n="faq2_q">كم تستغرق معالجة تأشيرة الزيارة العائلية؟</span><svg class="icon"><use href="#i-x"/></svg></summary><div class="faq-body" data-i18n="faq2_a">تختلف المدة حسب صلة القرابة ونوع التأشيرة، وسيتم إبلاغك بمدة تقديرية فور مراجعة طلبك.</div></details>
+      <details class="faq-item reveal"><summary><span data-i18n="faq3_q">كيف أتابع حالة طلبي؟</span><svg class="icon"><use href="#i-x"/></svg></summary><div class="faq-body" data-i18n="faq3_a">أدخل رقم الطلب مع رقم الهاتف أو الجواز في صفحة "تتبع الطلب" لمشاهدة حالته على مسار واضح من الاستلام حتى الإنجاز.</div></details>
+      <details class="faq-item reveal"><summary><span data-i18n="faq4_q">هل لديكم فروع في صنعاء وعدن؟</span><svg class="icon"><use href="#i-x"/></svg></summary><div class="faq-body" data-i18n="faq4_a">نعم، لدينا فرع في شارع القدس بصنعاء مقابل السفارة السعودية، وفرع في جولة السفينة بعدن خلف مستشفى عدن الألماني.</div></details>
+    </div>
+  </div>
+</section>
+
+<!-- =========================================================
+     FINAL CTA
+     ========================================================= -->
+<section>
+  <div class="container">
+    <div class="final-cta reveal">
+      <h2 data-i18n="final_title">جاهز لتبدأ رحلتك؟</h2>
+      <p data-i18n="final_sub">أرسل طلبك الآن ودع فريق فخامة سفر يتولى الباقي بثقة واحترافية.</p>
+      <div class="cta-row">
+        <a href="#services" class="btn btn-gold" data-i18n="final_cta1">إرسال طلب جديد</a>
+        <a href="#tracking" class="btn btn-ghost" style="background:rgba(255,255,255,.1); color:#fff; border-color:rgba(255,255,255,.25)" data-i18n="final_cta2">تتبع طلب سابق</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =========================================================
+     FOOTER
+     ========================================================= -->
+<footer id="contact">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="#" class="brand">
+          <svg class="logo-full" viewBox="0 0 359.503 81.716" role="img" aria-label="فخامة سفر"><use href="#logo-full"/></svg>
+        </a>
+        <p data-i18n="footer_about">منصة خدمات سفر فاخرة تدير معاملاتك بعناية بشرية موثوقة، من التأشيرات إلى الحج والعمرة والتنقلات.</p>
+        <div class="social-row">
+          <a href="https://facebook.com/fakhmatravel" target="_blank" rel="noopener" aria-label="Facebook"><svg class="icon"><use href="#i-fb"/></svg></a>
+          <a href="https://instagram.com/fakhmatravel" target="_blank" rel="noopener" aria-label="Instagram"><svg class="icon"><use href="#i-insta"/></svg></a>
+          <a href="https://threads.com/@fakhmatravel" target="_blank" rel="noopener" aria-label="Threads"><svg class="icon"><use href="#i-threads"/></svg></a>
+          <a href="https://tiktok.com/@fakhmatravel" target="_blank" rel="noopener" aria-label="TikTok"><svg class="icon"><use href="#i-tiktok"/></svg></a>
+          <a href="https://youtube.com/@fakhmatravel" target="_blank" rel="noopener" aria-label="YouTube"><svg class="icon"><use href="#i-youtube"/></svg></a>
+          <a href="https://snapchat.com/add/fakhama.safar" target="_blank" rel="noopener" aria-label="Snapchat"><svg class="icon"><use href="#i-snap"/></svg></a>
+          <a href="https://x.com/fakhmatravel" target="_blank" rel="noopener" aria-label="X"><svg class="icon"><use href="#i-x"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h5 data-i18n="footer_branches">الفروع</h5>
+        <a class="branch" href="https://maps.app.goo.gl/dWqxk1uroTZLRf9H6" target="_blank" rel="noopener noreferrer" aria-label="فتح موقع الفرع على خرائط جوجل"><svg class="icon" style="width:18px;height:18px"><use href="#i-pin"/></svg><div><b data-i18n="branch_sanaa">صنعاء</b><span data-i18n="branch_sanaa_addr">شارع القدس، مقابل السفارة السعودية</span></div></a>
+        <div class="branch"><svg class="icon" style="width:18px;height:18px"><use href="#i-pin"/></svg><div><b data-i18n="branch_aden">عدن</b><span data-i18n="branch_aden_addr">جولة السفينة، خلف مستشفى عدن الألماني</span></div></div>
+      </div>
+      <div>
+        <h5 data-i18n="footer_links">روابط سريعة</h5>
+        <ul>
+          <li><a href="#services" data-i18n="nav_services">الخدمات</a></li>
+          <li><a href="#offers" data-i18n="nav_offers">العروض</a></li>
+          <li><a href="#tracking" data-i18n="nav_tracking">تتبع الطلب</a></li>
+          <li><a href="#about" data-i18n="nav_about">من نحن</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5 data-i18n="footer_contact">تواصل معنا</h5>
+        <div class="footer-contact-list">
+          <a class="contact-line" href="tel:+967783030533">
+            <svg class="icon"><use href="#i-phone"/></svg><span dir="ltr">+967 783 030 533</span>
+          </a>
+          <a class="contact-line" href="tel:+967773433309">
+            <svg class="icon"><use href="#i-phone"/></svg><span dir="ltr">+967 773 433 309</span>
+          </a>
+        </div>
+        <a class="footer-wa-btn" href="https://wa.me/+967783030533" target="_blank" rel="noopener">
+          <svg class="icon"><use href="#i-whatsapp"/></svg>
+          <span data-i18n="footer_wa_cta">تواصل عبر واتساب</span>
+        </a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span data-i18n="footer_rights">© 2026 فخامة سفر. جميع الحقوق محفوظة.</span>
+      <span data-i18n="footer_tag">صُنع بعناية لعملاء يستحقون الأفضل</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/i18n.js"></script>
+<script src="js/language-toggle.js"></script>
+<script src="js/theme-toggle.js"></script>
+<script src="js/nav-drawer.js"></script>
+<script src="js/request-tabs.js"></script>
+<script src="js/tracking-modal.js"></script>
+<script src="js/service-request-modal.js"></script>
+<script src="js/route-preview.js"></script>
+<script src="js/family-visa-form.js"></script>
+<script src="js/transport-form.js"></script>
+<script src="js/flight-form.js"></script>
+<script src="js/car-form.js"></script>
+<script src="js/countdown.js"></script>
+<script src="js/scroll-reveal.js"></script>
+<script src="js/visual-effects.js"></script>
+<script src="js/services-showcase.js"></script>
+</body>
+</html>
